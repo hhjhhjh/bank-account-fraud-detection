@@ -1,0 +1,26 @@
+{
+  "training_updates_blocked": true,
+  "inference_blocked": true,
+  "test_array_and_prediction_access_blocked": true,
+  "original_threshold_reselection_blocked": true,
+  "opened_numpy_files": [
+    "data/processed/full/train_X.npy",
+    "data/processed/full/train_y.npy",
+    "data/processed/full/validation_X.npy",
+    "data/processed/full/validation_y.npy",
+    "results/reference/selected-lr-comparison/predictions/e5-lr0.0001-seed42.npz",
+    "results/reference/selected-lr-comparison/predictions/e5-lr0.0001-seed43.npz",
+    "results/reference/selected-lr-comparison/predictions/e5-lr0.0001-seed44.npz"
+  ],
+  "protected_file_count": 426,
+  "protected_files_unchanged": true,
+  "model": "E5",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "conditions": 5,
+  "operating_point_count": 15,
+  "new_operating_cap_selected": false
+}
