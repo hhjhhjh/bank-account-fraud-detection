@@ -1,4 +1,4 @@
-"""Plot the fixed-learning-rate Validation comparison from saved predictions."""
+"""Plot a Validation comparison from saved predictions."""
 
 import argparse
 import json
@@ -12,7 +12,7 @@ import pandas as pd
 from sklearn.metrics import precision_recall_curve
 
 
-def make_figures(directory):
+def make_figures(directory, title="Learning rate 0.001"):
     directory = Path(directory)
     report = json.loads((directory / "validation.json").read_text())
     validation = pd.read_csv(directory / "validation_summary.csv")
@@ -38,7 +38,7 @@ def make_figures(directory):
         values = [r["ap"] for r in report["runs"] if r["model"] == model]
         ax.scatter(x + np.linspace(-0.12, 0.12, len(values)), values, color=color, alpha=0.4, s=20)
     ax.set(xticks=range(len(models)), xticklabels=models, ylabel="Validation AP",
-           title="Learning rate 0.001: mean and sample SD", ylim=(0.15, 0.19))
+           title=f"{title}: mean and sample SD", ylim=(0.15, 0.19))
     ax.grid(axis="y", alpha=0.25)
     save(fig, "validation_ap")
 
@@ -72,8 +72,9 @@ def make_figures(directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, default=Path("results/reference/fixed-lr-comparison"))
+    parser.add_argument("--title", default="Learning rate 0.001")
     args = parser.parse_args()
-    make_figures(args.directory)
+    make_figures(args.directory, args.title)
 
 
 if __name__ == "__main__":

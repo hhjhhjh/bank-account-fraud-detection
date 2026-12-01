@@ -1,0 +1,15 @@
+{
+  "training_updates_blocked": true,
+  "threshold_selection_blocked": true,
+  "test_reevaluation_blocked": true,
+  "protected_file_count": 383,
+  "protected_files_unchanged": true,
+  "explained_rows": 658,
+  "primary_completeness": {
+    "max_abs_residual": 0.05575522651270148,
+    "mean_abs_residual": 0.010059764789239567,
+    "samples_exceeding_tolerance": 0,
+    "max_steps_used": 256
+  },
+  "alternative_baseline_completeness_exceeded": 0
+}

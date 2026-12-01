@@ -1,0 +1,402 @@
+{
+  "split": "test",
+  "run_name": "e5-lr0.0001-seed42",
+  "checkpoint_sha256": "70af5789fa17c31eb1010e0073c5df13d18c3bc861b6e9a4530242807859a347",
+  "operating_point": {
+    "validation_fpr_cap": 0.05,
+    "fpr_cap_exceeded": false,
+    "threshold": 1.3612898588180542,
+    "fpr": 0.04063302415762721,
+    "precision": 0.16335779024600777,
+    "recall": 0.5301120448179272,
+    "f1": 0.24975255691191026,
+    "tp": 757,
+    "tn": 91538,
+    "fp": 3877,
+    "fn": 671,
+    "confusion_matrix": [
+      [
+        91538,
+        3877
+      ],
+      [
+        671,
+        757
+      ]
+    ]
+  },
+  "output_explained": "fraud_logit",
+  "baseline": "transformed Train mean",
+  "baseline_logit": -1.2052150964736938,
+  "grouping": "sum signed encoded columns within original feature, then summarize",
+  "population": {
+    "rows": 256,
+    "fraud_rows": 4,
+    "sampling": "fixed-seed label-stratified sample; original class proportions retained approximately"
+  },
+  "cohorts": {
+    "TP": {
+      "available_rows": 757,
+      "sampled_rows": 100
+    },
+    "TN": {
+      "available_rows": 91538,
+      "sampled_rows": 100
+    },
+    "FP": {
+      "available_rows": 3877,
+      "sampled_rows": 100
+    },
+    "FN": {
+      "available_rows": 671,
+      "sampled_rows": 100
+    }
+  },
+  "cohort_sampling": "uniform without replacement within each outcome; four cohorts are not the Test population",
+  "local_selection": "closest to median logit in each complete outcome group; earliest row breaks ties",
+  "explained_rows": 658,
+  "feature_names": [
+    "income",
+    "name_email_similarity",
+    "prev_address_months_count",
+    "current_address_months_count",
+    "customer_age",
+    "days_since_request",
+    "intended_balcon_amount",
+    "zip_count_4w",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "credit_risk_score",
+    "bank_months_count",
+    "proposed_credit_limit",
+    "session_length_in_minutes",
+    "device_distinct_emails",
+    "device_fraud_count",
+    "email_is_free",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "has_other_cards",
+    "foreign_request",
+    "keep_alive_session",
+    "payment_type",
+    "employment_status",
+    "housing_status",
+    "source",
+    "device_os"
+  ],
+  "cases": {
+    "TP": {
+      "test_row": 92492,
+      "source_row_id": 995649,
+      "label": 1,
+      "logit": 2.3250081539154053,
+      "threshold": 1.3612898588180542,
+      "baseline_logit": -1.2052150964736938,
+      "attribution_sum": 3.5260201923265413,
+      "residual": -0.00420317727184738,
+      "steps": 64,
+      "attributions": {
+        "income": -0.06413324922323227,
+        "name_email_similarity": 0.34577494859695435,
+        "prev_address_months_count": 0.13309642300009727,
+        "current_address_months_count": 0.007524213753640652,
+        "customer_age": -0.20880970358848572,
+        "days_since_request": 0.28213760256767273,
+        "intended_balcon_amount": 0.0925602987408638,
+        "zip_count_4w": -0.2620132267475128,
+        "velocity_6h": 0.1006704568862915,
+        "velocity_24h": -0.19184011220932007,
+        "velocity_4w": 0.4749736189842224,
+        "bank_branch_count_8w": 0.03364245221018791,
+        "date_of_birth_distinct_emails_4w": 0.027140427380800247,
+        "credit_risk_score": -0.031160196289420128,
+        "bank_months_count": 0.14376217604149133,
+        "proposed_credit_limit": 0.02302648313343525,
+        "session_length_in_minutes": 0.05600723490351811,
+        "device_distinct_emails": 0.2533472108480055,
+        "device_fraud_count": 0.0,
+        "email_is_free": 0.2118997722864151,
+        "phone_home_valid": -0.6442549824714661,
+        "phone_mobile_valid": 0.1824735403060913,
+        "has_other_cards": 0.20876698195934296,
+        "foreign_request": -0.014448422938585281,
+        "keep_alive_session": 0.3571797311306,
+        "payment_type": 0.1943540159118129,
+        "employment_status": 0.14756713611495798,
+        "housing_status": 0.8664952667750185,
+        "source": -0.00027203455101698637,
+        "device_os": 0.8005521288141608
+      }
+    },
+    "TN": {
+      "test_row": 40558,
+      "source_row_id": 943715,
+      "label": 0,
+      "logit": -2.2293946743011475,
+      "threshold": 1.3612898588180542,
+      "baseline_logit": -1.2052150964736938,
+      "attribution_sum": -1.0327450847289583,
+      "residual": -0.008565506901504705,
+      "steps": 64,
+      "attributions": {
+        "income": -0.38292649388313293,
+        "name_email_similarity": -0.03110741451382637,
+        "prev_address_months_count": 0.16859538853168488,
+        "current_address_months_count": 0.0033307455014437437,
+        "customer_age": 0.4165126085281372,
+        "days_since_request": -0.29842135310173035,
+        "intended_balcon_amount": 0.12364964769221842,
+        "zip_count_4w": -0.21967118978500366,
+        "velocity_6h": 0.15555429458618164,
+        "velocity_24h": -0.3005295693874359,
+        "velocity_4w": 0.23511841893196106,
+        "bank_branch_count_8w": 0.030051175504922867,
+        "date_of_birth_distinct_emails_4w": 0.4230664074420929,
+        "credit_risk_score": 0.1057911068201065,
+        "bank_months_count": 0.11870475113391876,
+        "proposed_credit_limit": -0.002111988142132759,
+        "session_length_in_minutes": 0.08859915600623935,
+        "device_distinct_emails": -0.028721975366352126,
+        "device_fraud_count": 0.0,
+        "email_is_free": -0.5270461440086365,
+        "phone_home_valid": -0.7055249214172363,
+        "phone_mobile_valid": 0.2626725137233734,
+        "has_other_cards": 0.3019169867038727,
+        "foreign_request": -0.021017735823988914,
+        "keep_alive_session": -0.3685676157474518,
+        "payment_type": 0.25277581124100834,
+        "employment_status": 0.19902261420429568,
+        "housing_status": -0.721089846410905,
+        "source": 0.00017982057761400938,
+        "device_os": -0.31155028427019715
+      }
+    },
+    "FP": {
+      "test_row": 89561,
+      "source_row_id": 992718,
+      "label": 0,
+      "logit": 1.8442517518997192,
+      "threshold": 1.3612898588180542,
+      "baseline_logit": -1.2052150964736938,
+      "attribution_sum": 3.0363138814318518,
+      "residual": -0.013152966941561317,
+      "steps": 64,
+      "attributions": {
+        "income": 0.3007759153842926,
+        "name_email_similarity": 0.007686210796236992,
+        "prev_address_months_count": 0.15777592547237873,
+        "current_address_months_count": -0.36634436482563615,
+        "customer_age": 0.2767648994922638,
+        "days_since_request": -0.2308310568332672,
+        "intended_balcon_amount": 0.10802930523641407,
+        "zip_count_4w": -0.2994171679019928,
+        "velocity_6h": 0.15902620553970337,
+        "velocity_24h": -0.20546521246433258,
+        "velocity_4w": 0.18235993385314941,
+        "bank_branch_count_8w": -0.4859500527381897,
+        "date_of_birth_distinct_emails_4w": -0.022931449115276337,
+        "credit_risk_score": -0.04289962723851204,
+        "bank_months_count": 0.1513008400797844,
+        "proposed_credit_limit": 0.012586930766701698,
+        "session_length_in_minutes": 0.060557572520338,
+        "device_distinct_emails": -0.017065239720977843,
+        "device_fraud_count": 0.0,
+        "email_is_free": 0.25121501088142395,
+        "phone_home_valid": 0.3717522919178009,
+        "phone_mobile_valid": -0.026197968050837517,
+        "has_other_cards": 0.23849661648273468,
+        "foreign_request": -0.017087724059820175,
+        "keep_alive_session": 0.41857680678367615,
+        "payment_type": -0.06962049422145355,
+        "employment_status": 0.17006351270902087,
+        "housing_status": 1.025626141607063,
+        "source": -0.00032421783544123173,
+        "device_os": 0.9278543369146064
+      }
+    },
+    "FN": {
+      "test_row": 71478,
+      "source_row_id": 974635,
+      "label": 1,
+      "logit": 0.30438581109046936,
+      "threshold": 1.3612898588180542,
+      "baseline_logit": -1.2052150964736938,
+      "attribution_sum": 1.5078659684986633,
+      "residual": -0.001734909263177542,
+      "steps": 64,
+      "attributions": {
+        "income": 0.5532298684120178,
+        "name_email_similarity": 0.03664281219244003,
+        "prev_address_months_count": 0.1538812220096588,
+        "current_address_months_count": -0.17453305725939572,
+        "customer_age": -0.009034396149218082,
+        "days_since_request": -0.24100328981876373,
+        "intended_balcon_amount": -0.4134741239249706,
+        "zip_count_4w": 0.21441161632537842,
+        "velocity_6h": 0.10474243015050888,
+        "velocity_24h": -0.024049120023846626,
+        "velocity_4w": 0.34724944829940796,
+        "bank_branch_count_8w": 0.032378409057855606,
+        "date_of_birth_distinct_emails_4w": 0.02922428399324417,
+        "credit_risk_score": -0.037584420293569565,
+        "bank_months_count": -0.2285030595958233,
+        "proposed_credit_limit": 0.00911259837448597,
+        "session_length_in_minutes": 0.0629506156546995,
+        "device_distinct_emails": -0.019829964585369453,
+        "device_fraud_count": 0.0,
+        "email_is_free": 0.25277769565582275,
+        "phone_home_valid": -0.6844557523727417,
+        "phone_mobile_valid": -0.026174522936344147,
+        "has_other_cards": 0.2511610686779022,
+        "foreign_request": 0.5974124073982239,
+        "keep_alive_session": -0.31738531589508057,
+        "payment_type": -0.03180303261615336,
+        "employment_status": 0.17353896306667593,
+        "housing_status": -0.07479315859382041,
+        "source": 3.206916153430939e-05,
+        "device_os": 0.9717436741339043
+      }
+    }
+  },
+  "cohort_stability": {
+    "TP": {
+      "subset_vs_full": {
+        "spearman_rank_correlation": 0.9915461624026695,
+        "top_k": 10,
+        "top_k_overlap": 9,
+        "top_k_signed_mean_agreement": 1.0,
+        "sample_sizes": [
+          50,
+          100
+        ],
+        "overlapping_rows": 50
+      },
+      "split_half": {
+        "spearman_rank_correlation": 0.9839822024471635,
+        "top_k": 10,
+        "top_k_overlap": 9,
+        "top_k_signed_mean_agreement": 1.0,
+        "sample_sizes": [
+          50,
+          50
+        ],
+        "overlapping_rows": 0
+      }
+    },
+    "TN": {
+      "subset_vs_full": {
+        "spearman_rank_correlation": 0.9942157953281423,
+        "top_k": 10,
+        "top_k_overlap": 10,
+        "top_k_signed_mean_agreement": 1.0,
+        "sample_sizes": [
+          50,
+          100
+        ],
+        "overlapping_rows": 50
+      },
+      "split_half": {
+        "spearman_rank_correlation": 0.9830923248053391,
+        "top_k": 10,
+        "top_k_overlap": 10,
+        "top_k_signed_mean_agreement": 0.8,
+        "sample_sizes": [
+          50,
+          50
+        ],
+        "overlapping_rows": 0
+      }
+    },
+    "FP": {
+      "subset_vs_full": {
+        "spearman_rank_correlation": 0.9937708565072303,
+        "top_k": 10,
+        "top_k_overlap": 10,
+        "top_k_signed_mean_agreement": 0.9,
+        "sample_sizes": [
+          50,
+          100
+        ],
+        "overlapping_rows": 50
+      },
+      "split_half": {
+        "spearman_rank_correlation": 0.986206896551724,
+        "top_k": 10,
+        "top_k_overlap": 10,
+        "top_k_signed_mean_agreement": 0.9,
+        "sample_sizes": [
+          50,
+          50
+        ],
+        "overlapping_rows": 0
+      }
+    },
+    "FN": {
+      "subset_vs_full": {
+        "spearman_rank_correlation": 0.9942157953281423,
+        "top_k": 10,
+        "top_k_overlap": 9,
+        "top_k_signed_mean_agreement": 0.7,
+        "sample_sizes": [
+          50,
+          100
+        ],
+        "overlapping_rows": 50
+      },
+      "split_half": {
+        "spearman_rank_correlation": 0.9759733036707454,
+        "top_k": 10,
+        "top_k_overlap": 9,
+        "top_k_signed_mean_agreement": 0.7,
+        "sample_sizes": [
+          50,
+          50
+        ],
+        "overlapping_rows": 0
+      }
+    }
+  },
+  "baseline_sensitivity": {
+    "sample_rows": 32,
+    "per_outcome_rows": 8,
+    "selection": "first fixed-seed random draw rows from each outcome cohort",
+    "alternative_baseline": "actual Train row with smallest squared Euclidean distance to transformed Train mean; earliest row breaks ties",
+    "train_source_row_id": 416055,
+    "alternative_baseline_logit": -0.8466854095458984,
+    "spearman_rank_correlation": 0.8726909388976052,
+    "top_k": 10,
+    "top_k_overlap": 9,
+    "top_k_signed_mean_agreement": 1.0,
+    "max_abs_completeness_residual": 0.04756276087482547,
+    "samples_exceeding_tolerance": 0
+  },
+  "completeness": {
+    "max_abs_residual": 0.05575522651270148,
+    "mean_abs_residual": 0.010059764789239567,
+    "samples_exceeding_tolerance": 0,
+    "max_steps_used": 256
+  },
+  "elapsed_ig_and_summary_seconds": 9.155000167000253,
+  "settings": {
+    "sampling_seed": 42,
+    "global_rows": 256,
+    "cohort_rows": 100,
+    "sensitivity_per_group": 8,
+    "explain_batch_size": 8,
+    "initial_steps": 64,
+    "max_steps": 2048,
+    "internal_batch_size": 64,
+    "completeness_atol": 0.01,
+    "completeness_rtol": 0.01
+  },
+  "limitations": [
+    "descriptive associations, not causes of fraud",
+    "no model or threshold changes",
+    "one model seed, one Test month and finite explanation samples",
+    "mean one-hot and binary baseline can be an unrealizable application; interpolation also crosses non-observed inputs",
+    "cohort differences condition on model outcomes; sampling and baseline affect explanations"
+  ]
+}

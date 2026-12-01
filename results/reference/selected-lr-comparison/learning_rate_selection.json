@@ -1,0 +1,214 @@
+{
+  "protocol_sha256": "02f1c4197c1e47f4369051fe2be9cd8b88554a592110c594664856533149f87e",
+  "selection_seed": 42,
+  "criterion": "maximum unrounded Validation AP; exact ties prefer 0.001, then lower learning rate",
+  "selected": {
+    "b0": 0.001,
+    "e1": 0.0003,
+    "e2": 0.001,
+    "e3": 0.0003,
+    "e4": 0.0003,
+    "e5": 0.0001
+  },
+  "candidates": [
+    {
+      "model": "b0",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "194d46648da2dd2ed7bcaaa828eb025272aeefa7774df64971b6957328e6d47e",
+        "best.pt": "81bbcf667e7c63dc2e1d213ebed8277db2e02bd20cc04513f04fe5f29b2b120c",
+        "last.pt": "52c2a5cca2453c76c29fe8ee9104716c489f86e90c687209a0196a5dd11e18f4"
+      },
+      "run_dir": "lr-search/b0/lr0.0003-seed42"
+    },
+    {
+      "model": "b0",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "175ddd3be4fabdfc8c68bd3dad436da9d24fbf9e33f57b1d49c78b70077d6d80",
+        "best.pt": "003bebf05b270c077c71c89913882db07a8e6bc451760b709d878c8ef46b595a",
+        "last.pt": "187feb8d3732ba9100537c718116abbe7244b4a3e02463a468a6349b67d5e38b"
+      },
+      "run_dir": "b0/school-b0-seed42"
+    },
+    {
+      "model": "b0",
+      "learning_rate": 0.003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "2ffcb00704765963e3d69256f0c0c8ad84e6eec68da40afe64c6586dbf51f826",
+        "best.pt": "054d9c8640885290061f24005d41d4014136dc61a5d6533439475b5dc07a6a5d",
+        "last.pt": "837bee10d1e1109df2fa22358b16269b1e691f071f4828612918122e3fd61c6e"
+      },
+      "run_dir": "lr-search/b0/lr0.003-seed42"
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "1f5d8951bf07db90f98d604a242fe116cbe38d27401d0eaf00face2358139bb2",
+        "best.pt": "706b0707ca4a9daec2cddf0ec24d2c8e00e7200a3a9c0773d83248c5f9cd1d1e",
+        "last.pt": "28320ba94fb50c41bf269dfa53ddd5935fbcf94181bbb9951e2c2af4d1a36d15"
+      },
+      "run_dir": "lr-search/e1/lr0.0003-seed42"
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "e4a0cf7fafea5fc88d80b612292c56deee4b432429d96b5aac1201dfbea58f6a",
+        "best.pt": "f21520a9ca91709ae9acbc57a60346ea816df1f5a1beb2cb4b2da419d54b0d6c",
+        "last.pt": "68076dae78e0de29bf5fe064000a9a7155eb6896d4d1f72695d5e9727271e84d"
+      },
+      "run_dir": "e1/school-e1-seed42"
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "e2ec540ad3f7d54e644eb3bb66b2188b3bbe6c08408183381017686f70171e5e",
+        "best.pt": "f05e5d569ddbdc21ee1f83bc84ab12901298b0dc3a23d13c7859eba4ba750863",
+        "last.pt": "09a043202081e2b1be4eba02154ea7988726faa0b74740f13e5f73e1182bfa7e"
+      },
+      "run_dir": "lr-search/e1/lr0.003-seed42"
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "f411d6e90e1a3d08ee72b0ebb3d59ffffb71d98ac0bf14c4cac3c59f70f93eb0",
+        "best.pt": "fd277f1c19597890498cc7585c895b531211eb1e13a6cf05edc13b13beab06f4",
+        "last.pt": "cc4ac3a47fee39923f577f5422d2f0a9ef58d56488da86561ad435b318527089"
+      },
+      "run_dir": "lr-search/e2/lr0.0003-seed42"
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "26d192f9ea462bd6cdf4e09f83b122cff9112a05e6cded2813ae9c8da665596b",
+        "best.pt": "85b1b5c1fd49a936aa9044e0296e1c1ae898d372572ebd61da3b52e995493608",
+        "last.pt": "5a8df7cbffdbaf135dffe9f9ee999435f65cffc3df6c9b525c84db2b50986eae"
+      },
+      "run_dir": "e2/school-e2-gamma0.5-seed42"
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "11f8035d78af4125eb117ebd50613c767d8b449de8df6290345c7a9921a14df1",
+        "best.pt": "6819813ff4708c1fd1d9c856cf8afc642e9edafbdc9ec43ca0e95c1f8c9c126d",
+        "last.pt": "3dfabf15fc52cb8122e373f3adb6c264fe1afd4b5eb61060a9d54abb4a6b78eb"
+      },
+      "run_dir": "lr-search/e2/lr0.003-seed42"
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "e6a048a216b599b582fbd4f1caa8675f61c03fef679ffe2f96ded3f0aa796384",
+        "best.pt": "a27c397bb29ca4bb102547a95322463cfbbf167fbb4b25f41cdaef81e4465092",
+        "last.pt": "c03b87ac151ab41dfe9a720134dbba6e3b2ded8c706847645c138ab631528709"
+      },
+      "run_dir": "lr-search/e3/lr0.0003-seed42"
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "510263989ac7551cf0aea41225f091943a6604d112f892fc5268cf60ba0507e1",
+        "best.pt": "b792b3f4377ea651664696d9069cf20ea4b23a7106d482550652928f144a1648",
+        "last.pt": "a146a4c4641d9a8ddc56e9729e7c1856e10b9d89afa963e90875455626a460c2"
+      },
+      "run_dir": "e3/school-e3-seed42"
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "677aed821f18bb2ec06a77b8b559a441e9fb60f16a8f0b4aed3b92290888f3aa",
+        "best.pt": "b574812210994949dbe5075106da589c23f4bdc0e2c928656fa333ad31c68fef",
+        "last.pt": "dbd6e9ea593af382987293e817a28df62e57f37ff3a75e56d4c34bc8f9c8e7a9"
+      },
+      "run_dir": "lr-search/e3/lr0.003-seed42"
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "bd4c60a70047e8831704b10f91215d7d53139103db569cc06b293bde1eb8829d",
+        "best.pt": "bb86a71a7cbc23897bd3af7062dbd163ed88f477b65f8bc6df69ecc771e8f4ed",
+        "last.pt": "d24b1a8c3e5e7621897a43de2635e164a4507b15427cbbc29b9eda1f7e5bf784"
+      },
+      "run_dir": "lr-search/e4/lr0.0003-seed42"
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "8ddeb4ef4feeec2771864eaa5a5febc05448c4171caaf305d1966966251c6fad",
+        "best.pt": "ec8e98b77a12d60848a8d1f4a71db9dc3bf5fd62f21e0e14335543cde6fd470b",
+        "last.pt": "d0bc1e00cf217e07a57300d6c88ca8239746063f4f66827c47c3a659cfe4c7d4"
+      },
+      "run_dir": "e4/school-e4-ratio0.1-lr0.001-seed42"
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "def234c5a36ecbe4b8928da50d13d435a1ba38378217f968843a0773b4e0e0b6",
+        "best.pt": "42c8655649f7dd6b410a8c001da8d94074fe242df837df3999127ec6b6cbab02",
+        "last.pt": "8bf5225b9a4a9b8652a93f2c0bb1bbaa77fda7174e7b933cbb4b0bb79a12d1bd"
+      },
+      "run_dir": "lr-search/e4/lr0.003-seed42"
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.0001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "8ed84728ccd9600cbbc1e9b012dbad1d2ae3df46faf7f8bdb9b13c36bb81d6ba",
+        "best.pt": "70af5789fa17c31eb1010e0073c5df13d18c3bc861b6e9a4530242807859a347",
+        "last.pt": "849c827efed807ceeb6efbe71e7a03c1397814a91fa178de8aa1a30903efa8b2"
+      },
+      "run_dir": "lr-search/e5/lr0.0001-seed42"
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "82f9d62be7a69a068d0d38d14ad09c4d7372897117f86da9d40098ce2ae2bd76",
+        "best.pt": "d0b6c2bb80ea07db47594c38e30262a18ae72b649c099937c35ab76a072ad373",
+        "last.pt": "fd3c28aa589a8f1bf267c7b8c33be41dd8b476dc40e085d6b9028fbc3f499fd9"
+      },
+      "run_dir": "lr-search/e5/lr0.0003-seed42"
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "files_sha256": {
+        "metrics.json": "117f335b2a22bc51787d935278df784680f80e4d5a3aab8d9ecf3dc9192b69db",
+        "best.pt": "73b6824dc18e10bb383c05409267198641e5f3f41383ad627800f13d44625479",
+        "last.pt": "c705a461334e9ea99f831a705fb3009f4eee0ecc10580ff53b062cfc21a06fbb"
+      },
+      "run_dir": "e5/school-e5-lr0.001-seed42"
+    }
+  ],
+  "limitation": "Seed 42 is used for selection and is included in the three-seed report; Validation scores may be optimistic."
+}
