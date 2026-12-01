@@ -1,0 +1,8 @@
+search_config = "configs/learning-rate-search.toml"
+output_dir = "results/reference/selected-lr-comparison"
+fixed_dir = "results/reference/fixed-lr-comparison"
+device = "cpu"
+batch_size = 256
+fpr_caps = [0.01, 0.05]
+xai_seed = 42
+xai_fpr_cap = 0.05

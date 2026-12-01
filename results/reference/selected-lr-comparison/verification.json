@@ -1,0 +1,16 @@
+{
+  "stage": "selected_validation",
+  "test_access_blocked": true,
+  "training_updates_blocked": true,
+  "opened_numpy_files": [
+    "data/processed/full/train_X.npy",
+    "data/processed/full/train_y.npy",
+    "data/processed/full/validation_X.npy",
+    "data/processed/full/validation_y.npy"
+  ],
+  "protected_file_count": 276,
+  "protected_files_unchanged": true,
+  "run_count": 18,
+  "threshold_count": 36,
+  "maximum_ap_difference": 7.921559780355025e-08
+}

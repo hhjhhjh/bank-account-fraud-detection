@@ -1,0 +1,4888 @@
+{
+  "protocol_sha256": "02f1c4197c1e47f4369051fe2be9cd8b88554a592110c594664856533149f87e",
+  "runs": [
+    {
+      "model": "b0",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/b0/school-b0-seed42",
+      "signature": {
+        "experiment": "B0",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        }
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "B0",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          }
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 7,
+        "best_validation_ap": 0.1680496473474849,
+        "total_epoch_seconds": 58.961447805399075,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.0488920177150999,
+            "validation_loss": 0.05494482314923434,
+            "validation_ap": 0.15132607520831187,
+            "seconds": 5.244703732896596,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.044413437755999055,
+            "validation_loss": 0.054149662529037565,
+            "validation_ap": 0.15968134984698554,
+            "seconds": 4.997195552801713,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.044096293356968755,
+            "validation_loss": 0.05782212253152182,
+            "validation_ap": 0.16493705606789602,
+            "seconds": 4.930543166119605,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.0437516113318415,
+            "validation_loss": 0.05400695065327777,
+            "validation_ap": 0.16417321706984775,
+            "seconds": 4.083647393854335,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.04343900197946964,
+            "validation_loss": 0.054028062730538284,
+            "validation_ap": 0.16314962155509466,
+            "seconds": 4.709546754136682,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.04330340651877471,
+            "validation_loss": 0.05360803103050875,
+            "validation_ap": 0.16701497638276583,
+            "seconds": 4.978438877966255,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.04306953935956601,
+            "validation_loss": 0.054245263422122235,
+            "validation_ap": 0.1680496473474849,
+            "seconds": 5.00155163789168,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.04299464058895706,
+            "validation_loss": 0.05417936990349861,
+            "validation_ap": 0.16221626861588467,
+            "seconds": 5.007743138819933,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.04281784472944613,
+            "validation_loss": 0.05461701777453086,
+            "validation_ap": 0.1637855440451793,
+            "seconds": 4.996237591840327,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.042671312368811734,
+            "validation_loss": 0.05596160474952778,
+            "validation_ap": 0.16301892013545938,
+            "seconds": 5.033253076951951,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.04256263570244187,
+            "validation_loss": 0.05507651025249041,
+            "validation_ap": 0.16804735924765687,
+            "seconds": 5.03428606595844,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.04241177266111316,
+            "validation_loss": 0.05466265698292712,
+            "validation_ap": 0.16300229781696474,
+            "seconds": 4.944300816161558,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "175ddd3be4fabdfc8c68bd3dad436da9d24fbf9e33f57b1d49c78b70077d6d80",
+        "best.pt": "003bebf05b270c077c71c89913882db07a8e6bc451760b709d878c8ef46b595a",
+        "last.pt": "187feb8d3732ba9100537c718116abbe7244b4a3e02463a468a6349b67d5e38b"
+      }
+    },
+    {
+      "model": "b0",
+      "learning_rate": 0.001,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/b0/school-b0-seed43",
+      "signature": {
+        "experiment": "B0",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        }
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "B0",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          }
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 11,
+        "best_validation_ap": 0.16907020457780642,
+        "total_epoch_seconds": 58.13349514780566,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.04861540149662181,
+            "validation_loss": 0.05449572389039069,
+            "validation_ap": 0.1559677793149665,
+            "seconds": 3.976463299943134,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.04445297168155254,
+            "validation_loss": 0.05860461851612376,
+            "validation_ap": 0.15971769469477673,
+            "seconds": 3.6150922370143235,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.04399624033271889,
+            "validation_loss": 0.05405877842379475,
+            "validation_ap": 0.1631261702021728,
+            "seconds": 3.6183490101248026,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.043666909922233675,
+            "validation_loss": 0.05406824501986097,
+            "validation_ap": 0.16113307624874354,
+            "seconds": 3.623048607027158,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.04346918535696694,
+            "validation_loss": 0.05373438203053118,
+            "validation_ap": 0.16411555970999156,
+            "seconds": 3.622210839064792,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.04321953472714561,
+            "validation_loss": 0.05441163789827252,
+            "validation_ap": 0.1620576383499385,
+            "seconds": 3.6213783060666174,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.04310357642888195,
+            "validation_loss": 0.054004389228418145,
+            "validation_ap": 0.16220563705176183,
+            "seconds": 3.6142248320393264,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.04295734399545147,
+            "validation_loss": 0.05443481039692555,
+            "validation_ap": 0.16559900175819314,
+            "seconds": 3.619966016849503,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.042841622922428046,
+            "validation_loss": 0.05604053375762151,
+            "validation_ap": 0.16601975063535435,
+            "seconds": 3.5861892960965633,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.04262395138103998,
+            "validation_loss": 0.05505173550953827,
+            "validation_ap": 0.16887133269118082,
+            "seconds": 3.6079179090447724,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.042568621005487375,
+            "validation_loss": 0.054604901139581094,
+            "validation_ap": 0.16907020457780642,
+            "seconds": 3.619698196882382,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.04242396989989936,
+            "validation_loss": 0.05381545171810584,
+            "validation_ap": 0.16503777365239825,
+            "seconds": 3.5997377918101847,
+            "device": "cuda"
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.04223328305646778,
+            "validation_loss": 0.053817779894773,
+            "validation_ap": 0.16706009209266612,
+            "seconds": 3.5861907189246267,
+            "device": "cuda"
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.04219965963660571,
+            "validation_loss": 0.05448376269215231,
+            "validation_ap": 0.16773823297328036,
+            "seconds": 3.6023303819820285,
+            "device": "cuda"
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.042070211760124585,
+            "validation_loss": 0.05524798472324522,
+            "validation_ap": 0.16641541280530495,
+            "seconds": 3.602913283975795,
+            "device": "cuda"
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.04183249505242712,
+            "validation_loss": 0.054210809040912446,
+            "validation_ap": 0.16261961566577243,
+            "seconds": 3.6177844209596515,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "6e72a24229e9ae54cfdc131f641ea53ae340b282036eda516e6bc1e48debe4b9",
+        "best.pt": "f29bd4b44ccdff656d33aa889db5dea09a0ea09efe98c8f1e123b9623ed139b8",
+        "last.pt": "51b5421e551bff41b3b995024d32882b1cee29a6e13a3fe0d152437ee7e2b257"
+      }
+    },
+    {
+      "model": "b0",
+      "learning_rate": 0.001,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/b0/school-b0-seed44",
+      "signature": {
+        "experiment": "B0",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        }
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "B0",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          }
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 14,
+        "best_validation_ap": 0.16832258091730104,
+        "total_epoch_seconds": 95.49168094294146,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.04850110436672422,
+            "validation_loss": 0.05918751835380025,
+            "validation_ap": 0.15233570855188255,
+            "seconds": 5.240975495893508,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.04433556762230578,
+            "validation_loss": 0.05414063036722832,
+            "validation_ap": 0.16057956406017676,
+            "seconds": 5.036444308003411,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.04392817555693713,
+            "validation_loss": 0.054142670183944044,
+            "validation_ap": 0.16061548853504365,
+            "seconds": 5.038584201829508,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.04363195845342891,
+            "validation_loss": 0.053626114232127424,
+            "validation_ap": 0.16672733810058368,
+            "seconds": 5.03724167495966,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.043389794941614,
+            "validation_loss": 0.054485634785118246,
+            "validation_ap": 0.16673067048467655,
+            "seconds": 5.0065250031184405,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.04325171003667144,
+            "validation_loss": 0.05397872585756708,
+            "validation_ap": 0.16523414222422425,
+            "seconds": 4.999445674009621,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.043036925582907205,
+            "validation_loss": 0.05454904385278603,
+            "validation_ap": 0.16546960887280948,
+            "seconds": 5.039722847985104,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.04292353700688531,
+            "validation_loss": 0.05580866824821487,
+            "validation_ap": 0.16696973340588311,
+            "seconds": 4.995225653983653,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.04279552477689643,
+            "validation_loss": 0.05507619129534472,
+            "validation_ap": 0.16744412985643867,
+            "seconds": 5.01700658001937,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.04263570848198282,
+            "validation_loss": 0.05431579119994852,
+            "validation_ap": 0.16627049318922268,
+            "seconds": 5.01364775095135,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.04246749944245646,
+            "validation_loss": 0.05389503925205573,
+            "validation_ap": 0.164652415828969,
+            "seconds": 5.054208545945585,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.042300146835960416,
+            "validation_loss": 0.05405518932135912,
+            "validation_ap": 0.16818824718639608,
+            "seconds": 4.68793175695464,
+            "device": "cuda"
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.04218621562371795,
+            "validation_loss": 0.054551553655057324,
+            "validation_ap": 0.16175747610541144,
+            "seconds": 5.067207918968052,
+            "device": "cuda"
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.04209176544320638,
+            "validation_loss": 0.05568196414324114,
+            "validation_ap": 0.16832258091730104,
+            "seconds": 5.067612936953083,
+            "device": "cuda"
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.041938166106638336,
+            "validation_loss": 0.05407376420178513,
+            "validation_ap": 0.1654793362794233,
+            "seconds": 5.066732453880832,
+            "device": "cuda"
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.04185474293338829,
+            "validation_loss": 0.054987448283412135,
+            "validation_ap": 0.16556419450275484,
+            "seconds": 5.039800878847018,
+            "device": "cuda"
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.041721348928597225,
+            "validation_loss": 0.05427918474793117,
+            "validation_ap": 0.16241126475335807,
+            "seconds": 5.015842096880078,
+            "device": "cuda"
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.041638902527617115,
+            "validation_loss": 0.05444034928340644,
+            "validation_ap": 0.1599125770002176,
+            "seconds": 5.038762448821217,
+            "device": "cuda"
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.04156566817526171,
+            "validation_loss": 0.054452235415984554,
+            "validation_ap": 0.15552668611512926,
+            "seconds": 5.028762714937329,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "d0f366330c18eb71c13f0e08b1a59ebdaa5ad0c6106fc58a4dbb32db523c9fe0",
+        "best.pt": "c4deb50b94409c518790d08c0129c81ed0801af19b304872063d37e96c302931",
+        "last.pt": "1ac70e2c4e40d0913194ad9f9d9260198a18ffbe4195a2158cfa717395737f5a"
+      }
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e1/lr0.0003-seed42",
+      "signature": {
+        "experiment": "E1",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E1",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064
+        },
+        "requested_epochs": 20,
+        "stop_reason": "epoch_limit",
+        "resumed_from": null,
+        "best_epoch": 18,
+        "best_validation_ap": 0.17162405661744667,
+        "total_epoch_seconds": 92.75962270470336,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15899780,
+          "total_optimizer_steps": 62120
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9044667463558764,
+            "validation_loss": 0.4495831676470564,
+            "validation_ap": 0.15849217480508562,
+            "seconds": 5.3172018439508975,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8506901955456672,
+            "validation_loss": 0.47908486419153956,
+            "validation_ap": 0.15916777840759425,
+            "seconds": 5.299121148884296,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8389172986968876,
+            "validation_loss": 0.3995726268396038,
+            "validation_ap": 0.16121662165511194,
+            "seconds": 5.31744921579957,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8304868838832211,
+            "validation_loss": 0.47191866301068996,
+            "validation_ap": 0.1597389181529775,
+            "seconds": 5.339953539893031,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8218459528605344,
+            "validation_loss": 0.45194305468615975,
+            "validation_ap": 0.1657078979806509,
+            "seconds": 5.332371263764799,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8166889745567311,
+            "validation_loss": 0.4349690828945993,
+            "validation_ap": 0.16477328221410936,
+            "seconds": 5.341355599928647,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8078854034269817,
+            "validation_loss": 0.4604231860433825,
+            "validation_ap": 0.16736183913329827,
+            "seconds": 5.335599008947611,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8016771617126126,
+            "validation_loss": 0.37464813106370903,
+            "validation_ap": 0.16910682496955573,
+            "seconds": 5.242650642059743,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.7987572127166171,
+            "validation_loss": 0.45129917423697447,
+            "validation_ap": 0.16473020562877647,
+            "seconds": 5.301109035965055,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.7941166929085035,
+            "validation_loss": 0.37553276681140035,
+            "validation_ap": 0.16929333553139123,
+            "seconds": 5.3148352522403,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.790158845131413,
+            "validation_loss": 0.42212878123656433,
+            "validation_ap": 0.1649098045716623,
+            "seconds": 5.226855487097055,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.785631526339163,
+            "validation_loss": 0.43851112575496093,
+            "validation_ap": 0.16957981807553896,
+            "seconds": 3.8124372703023255,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7818823393391237,
+            "validation_loss": 0.4491551443322789,
+            "validation_ap": 0.16994248515869592,
+            "seconds": 3.8309141248464584,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7774466320352595,
+            "validation_loss": 0.41284207221751257,
+            "validation_ap": 0.17079350929645926,
+            "seconds": 3.8265069401822984,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7716768645281928,
+            "validation_loss": 0.41696226281859133,
+            "validation_ap": 0.1668810668080143,
+            "seconds": 3.8459769124165177,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.769520340409417,
+            "validation_loss": 0.40940229548310114,
+            "validation_ap": 0.17078115602471558,
+            "seconds": 3.8045591260306537,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7663299044229454,
+            "validation_loss": 0.46836042897904573,
+            "validation_ap": 0.17069320976561145,
+            "seconds": 3.825781013816595,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.7640342498515802,
+            "validation_loss": 0.4038362826753338,
+            "validation_ap": 0.17162405661744667,
+            "seconds": 3.81393164396286,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.7559849274317141,
+            "validation_loss": 0.45424906185512476,
+            "validation_ap": 0.1663485675621598,
+            "seconds": 3.819568845909089,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.7560925289929605,
+            "validation_loss": 0.41313190093787056,
+            "validation_ap": 0.1696915406418886,
+            "seconds": 3.8114447887055576,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "1f5d8951bf07db90f98d604a242fe116cbe38d27401d0eaf00face2358139bb2",
+        "best.pt": "706b0707ca4a9daec2cddf0ec24d2c8e00e7200a3a9c0773d83248c5f9cd1d1e",
+        "last.pt": "28320ba94fb50c41bf269dfa53ddd5935fbcf94181bbb9951e2c2af4d1a36d15"
+      }
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.0003,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e1/lr0.0003-seed43",
+      "signature": {
+        "experiment": "E1",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E1",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064
+        },
+        "requested_epochs": 20,
+        "stop_reason": "epoch_limit",
+        "resumed_from": null,
+        "best_epoch": 19,
+        "best_validation_ap": 0.16939056811993575,
+        "total_epoch_seconds": 79.1913902410306,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15899780,
+          "total_optimizer_steps": 62120
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9065606190654882,
+            "validation_loss": 0.4937992953516201,
+            "validation_ap": 0.15807931106867057,
+            "seconds": 5.51974873803556,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8528949826849592,
+            "validation_loss": 0.3959046174004695,
+            "validation_ap": 0.1577207107221296,
+            "seconds": 4.513248878065497,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8408829422519103,
+            "validation_loss": 0.47338048773760205,
+            "validation_ap": 0.15808337737935182,
+            "seconds": 3.80077165691182,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8312778321358171,
+            "validation_loss": 0.4484961350926386,
+            "validation_ap": 0.16193733058760926,
+            "seconds": 3.780950691085309,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8237381523264279,
+            "validation_loss": 0.446226924794479,
+            "validation_ap": 0.15834864930256345,
+            "seconds": 3.7912463769316673,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8140070326701604,
+            "validation_loss": 0.4458042135249051,
+            "validation_ap": 0.16502500545429993,
+            "seconds": 3.787973102647811,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8111242303162673,
+            "validation_loss": 0.38715650005353275,
+            "validation_ap": 0.165728357102623,
+            "seconds": 3.8021063609048724,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8053059014934871,
+            "validation_loss": 0.45030392141580566,
+            "validation_ap": 0.16368551569177786,
+            "seconds": 3.826871669385582,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8028636672834788,
+            "validation_loss": 0.37968467228088704,
+            "validation_ap": 0.1643030493132006,
+            "seconds": 3.799728778190911,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.7957628316094304,
+            "validation_loss": 0.4193986685227893,
+            "validation_ap": 0.16280754763284977,
+            "seconds": 3.810662525240332,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.7902985031984227,
+            "validation_loss": 0.43841714337859383,
+            "validation_ap": 0.16653604280479947,
+            "seconds": 3.791208017151803,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.7878704988582279,
+            "validation_loss": 0.4414348407447995,
+            "validation_ap": 0.16698805293271263,
+            "seconds": 3.7773053841665387,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7799302377662721,
+            "validation_loss": 0.4104387371438326,
+            "validation_ap": 0.1686593903349353,
+            "seconds": 3.8065806729719043,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7788864713094711,
+            "validation_loss": 0.4144897111976352,
+            "validation_ap": 0.16568390026065194,
+            "seconds": 3.800185619853437,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7765984326757089,
+            "validation_loss": 0.4060039848439678,
+            "validation_ap": 0.16885204662010272,
+            "seconds": 3.784061669372022,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.7681109685103051,
+            "validation_loss": 0.4539483486592139,
+            "validation_ap": 0.16921827932616956,
+            "seconds": 3.793776280246675,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7683109446366558,
+            "validation_loss": 0.4233661429913437,
+            "validation_ap": 0.1682621977184395,
+            "seconds": 3.7827038057148457,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.7641017715243525,
+            "validation_loss": 0.4549114175863268,
+            "validation_ap": 0.16645321294366716,
+            "seconds": 3.7766686300747097,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.7626911598302754,
+            "validation_loss": 0.4384102485459564,
+            "validation_ap": 0.16939056811993575,
+            "seconds": 3.7864608918316662,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.7555816499022573,
+            "validation_loss": 0.49599720483109777,
+            "validation_ap": 0.16354478827049687,
+            "seconds": 4.659130492247641,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "04e0240698a7c8f6636a035b5a5c8e07fdab1240a131f8057ccb07d8c3fc91c7",
+        "best.pt": "927050eb24a1bee6a2afe71b15b5b992ea4ad8c4dc832d60bb5c07d3041a2d87",
+        "last.pt": "d39a02066b7781471356d56965c7ff86ef53cf4b0714b0618ecd3116bcb00119"
+      }
+    },
+    {
+      "model": "e1",
+      "learning_rate": 0.0003,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e1/lr0.0003-seed44",
+      "signature": {
+        "experiment": "E1",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E1",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 15,
+        "best_validation_ap": 0.17174153969102002,
+        "total_epoch_seconds": 86.36158002307639,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15899780,
+          "total_optimizer_steps": 62120
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9059468857266956,
+            "validation_loss": 0.3644371115282331,
+            "validation_ap": 0.15773263399436344,
+            "seconds": 5.30369326332584,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8489031409872368,
+            "validation_loss": 0.4628836432929646,
+            "validation_ap": 0.1590458554877122,
+            "seconds": 5.287973965983838,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.836855062640584,
+            "validation_loss": 0.4626584758213503,
+            "validation_ap": 0.16202502555052528,
+            "seconds": 5.276795601006597,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8292332732369415,
+            "validation_loss": 0.43754054480875293,
+            "validation_ap": 0.1575019061786542,
+            "seconds": 5.086812803987414,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8194232912341062,
+            "validation_loss": 0.4558484841491615,
+            "validation_ap": 0.16540449916371538,
+            "seconds": 3.8233875180594623,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8144630909979133,
+            "validation_loss": 0.3918085937078214,
+            "validation_ap": 0.16669563892829936,
+            "seconds": 3.8207899387925863,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8089161823531134,
+            "validation_loss": 0.45702883036485237,
+            "validation_ap": 0.16544596321452182,
+            "seconds": 3.828445434104651,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8024932125945232,
+            "validation_loss": 0.38447254892857713,
+            "validation_ap": 0.1670744466758265,
+            "seconds": 3.8116728202439845,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.7979018541945078,
+            "validation_loss": 0.42430646161551344,
+            "validation_ap": 0.16468018590019,
+            "seconds": 3.809500727802515,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.7920453591239744,
+            "validation_loss": 0.4287984651244698,
+            "validation_ap": 0.171028847698718,
+            "seconds": 3.789264690130949,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.7896357973149484,
+            "validation_loss": 0.4750707947055525,
+            "validation_ap": 0.16949082931825604,
+            "seconds": 3.8168143960647285,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.7819910517964833,
+            "validation_loss": 0.42514286346049734,
+            "validation_ap": 0.17008509263821983,
+            "seconds": 3.7864056271500885,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7805026675353455,
+            "validation_loss": 0.42844509982108786,
+            "validation_ap": 0.16900387850816923,
+            "seconds": 3.7976647396571934,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7766069074315218,
+            "validation_loss": 0.42431046713713083,
+            "validation_ap": 0.17140097529417225,
+            "seconds": 4.950270200148225,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7701720531434998,
+            "validation_loss": 0.469790930700288,
+            "validation_ap": 0.17174153969102002,
+            "seconds": 5.332644154317677,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.7696057317311702,
+            "validation_loss": 0.41489912995254574,
+            "validation_ap": 0.1712425611406294,
+            "seconds": 5.343030794989318,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7627985849286671,
+            "validation_loss": 0.47368687521326025,
+            "validation_ap": 0.16820810716583093,
+            "seconds": 4.056134620215744,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.7589404224137374,
+            "validation_loss": 0.4278264858606131,
+            "validation_ap": 0.171218710407281,
+            "seconds": 3.810400907881558,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.7556324055621408,
+            "validation_loss": 0.47257469359185517,
+            "validation_ap": 0.1692707705162074,
+            "seconds": 3.824896634090692,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.7525897465416551,
+            "validation_loss": 0.3788829435148797,
+            "validation_ap": 0.17079193109766583,
+            "seconds": 3.8049811851233244,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "ef700a4f96d728e7bb1de3879b28212908da1b00605c54d41999a14be08d0642",
+        "best.pt": "b6a3d7005a65b19c07c00919f775596401d86b59f325525a239593606b8932f0",
+        "last.pt": "edc6e2f9cd807273e9505280af91064a991bf6defa60c511ed9e19918a108e1e"
+      }
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.001,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/e2/school-e2-gamma0.5-seed42",
+      "signature": {
+        "experiment": "E2",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BinaryFocalLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "focal_gamma": 0.5
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E2",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BinaryFocalLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "focal_gamma": 0.5
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 12,
+        "best_validation_ap": 0.1701155758213879,
+        "total_epoch_seconds": 80.279551923275,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.03426473907550196,
+            "validation_loss": 0.07069359321683638,
+            "validation_ap": 0.15322903317579753,
+            "seconds": 6.672320851124823,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.031404316068159265,
+            "validation_loss": 0.06576245042771844,
+            "validation_ap": 0.16158444717450043,
+            "seconds": 5.882927160942927,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.03113688495811911,
+            "validation_loss": 0.05452620428035963,
+            "validation_ap": 0.16677018639407928,
+            "seconds": 5.851729264948517,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.03088576658572046,
+            "validation_loss": 0.06085644833918251,
+            "validation_ap": 0.16408127908130862,
+            "seconds": 6.167533492902294,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.03068454176811831,
+            "validation_loss": 0.06481926066630268,
+            "validation_ap": 0.16238339262004273,
+            "seconds": 6.3611732120625675,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.03058183911797113,
+            "validation_loss": 0.06151444550084826,
+            "validation_ap": 0.16781303938978578,
+            "seconds": 4.104271015152335,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.03041501906318532,
+            "validation_loss": 0.057872232636283216,
+            "validation_ap": 0.16919280051385258,
+            "seconds": 4.111344649922103,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.03035814033926751,
+            "validation_loss": 0.05929789246539288,
+            "validation_ap": 0.1641310212921931,
+            "seconds": 4.107408954994753,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.030252473308146673,
+            "validation_loss": 0.05765884819589117,
+            "validation_ap": 0.167330903200329,
+            "seconds": 4.136236135149375,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.030132067947992402,
+            "validation_loss": 0.055302507832076596,
+            "validation_ap": 0.16880688872996172,
+            "seconds": 4.092710433062166,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.030065626176469747,
+            "validation_loss": 0.05668607529201246,
+            "validation_ap": 0.16922163121722814,
+            "seconds": 4.091666827909648,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.02993799507175518,
+            "validation_loss": 0.05771535222184622,
+            "validation_ap": 0.1701155758213879,
+            "seconds": 4.096895908005536,
+            "device": "cuda"
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.029833324937911437,
+            "validation_loss": 0.06166620071621682,
+            "validation_ap": 0.16196132051545853,
+            "seconds": 4.130193418823183,
+            "device": "cuda"
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.029694175147324513,
+            "validation_loss": 0.06024991635118272,
+            "validation_ap": 0.16397187133037,
+            "seconds": 4.112153433030471,
+            "device": "cuda"
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.0296539580536492,
+            "validation_loss": 0.057347858658989066,
+            "validation_ap": 0.166605437121769,
+            "seconds": 4.124276016140357,
+            "device": "cuda"
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.02960028891154603,
+            "validation_loss": 0.056619284642702834,
+            "validation_ap": 0.16938129831637844,
+            "seconds": 4.1074566170573235,
+            "device": "cuda"
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.029477124844495894,
+            "validation_loss": 0.0607274536407917,
+            "validation_ap": 0.16081345268938493,
+            "seconds": 4.129254532046616,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "26d192f9ea462bd6cdf4e09f83b122cff9112a05e6cded2813ae9c8da665596b",
+        "best.pt": "85b1b5c1fd49a936aa9044e0296e1c1ae898d372572ebd61da3b52e995493608",
+        "last.pt": "5a8df7cbffdbaf135dffe9f9ee999435f65cffc3df6c9b525c84db2b50986eae"
+      }
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.001,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/e2/school-e2-gamma0.5-seed43",
+      "signature": {
+        "experiment": "E2",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BinaryFocalLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "focal_gamma": 0.5
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E2",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BinaryFocalLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "focal_gamma": 0.5
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 11,
+        "best_validation_ap": 0.1726946640133951,
+        "total_epoch_seconds": 94.06460537808016,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.034080406644389695,
+            "validation_loss": 0.06657877478743876,
+            "validation_ap": 0.15708610661242986,
+            "seconds": 6.748242164961994,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.031407688714047394,
+            "validation_loss": 0.05451333237028485,
+            "validation_ap": 0.162054607870909,
+            "seconds": 5.958171983947977,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.031066802847011826,
+            "validation_loss": 0.06131869345180435,
+            "validation_ap": 0.16307993093514375,
+            "seconds": 6.220042133005336,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.03080443192064867,
+            "validation_loss": 0.06622724684318859,
+            "validation_ap": 0.16152467288591885,
+            "seconds": 7.287572524975985,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.030647612808992076,
+            "validation_loss": 0.062174571377313595,
+            "validation_ap": 0.16660329040552266,
+            "seconds": 5.894926754990593,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.030463216918185102,
+            "validation_loss": 0.05841014677256833,
+            "validation_ap": 0.16703945605154527,
+            "seconds": 5.932709456887096,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.030368839223897298,
+            "validation_loss": 0.05976883184709463,
+            "validation_ap": 0.16433843821523003,
+            "seconds": 6.981802158989012,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.03027770168798268,
+            "validation_loss": 0.05811058784384636,
+            "validation_ap": 0.1678964418352279,
+            "seconds": 5.955614926991984,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.030173247064316455,
+            "validation_loss": 0.055010234908004566,
+            "validation_ap": 0.16603902033963283,
+            "seconds": 5.945952085079625,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.03003244548359847,
+            "validation_loss": 0.05654675106481946,
+            "validation_ap": 0.16986037189034914,
+            "seconds": 6.553762145107612,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.029936151697401003,
+            "validation_loss": 0.05718457128029631,
+            "validation_ap": 0.1726946640133951,
+            "seconds": 5.919889711076394,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.029852831859707947,
+            "validation_loss": 0.061860915750626605,
+            "validation_ap": 0.16320692432445327,
+            "seconds": 5.91810249700211,
+            "device": "cuda"
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.029730953117746005,
+            "validation_loss": 0.059975681513620635,
+            "validation_ap": 0.172090530327132,
+            "seconds": 5.904270589118823,
+            "device": "cuda"
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.029691380358035094,
+            "validation_loss": 0.05833461547306097,
+            "validation_ap": 0.16481139951711324,
+            "seconds": 4.517932245042175,
+            "device": "cuda"
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.029643964442583753,
+            "validation_loss": 0.056082335948143984,
+            "validation_ap": 0.16919169483922486,
+            "seconds": 4.166382238967344,
+            "device": "cuda"
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.029478652291352134,
+            "validation_loss": 0.060658959797904845,
+            "validation_ap": 0.16454443081977338,
+            "seconds": 4.159231761936098,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "675a373e490952530813ac5094897e027e1898e90eb04288e684ffcad382ed2f",
+        "best.pt": "baf44c8c8072eefae2d726aca4bdb585abf2f1cac32683793d8d1abf374aa294",
+        "last.pt": "763ea92745acf7af89073009ebe36b96fbbc73d294250d2ef7f6c0a48a50f9fc"
+      }
+    },
+    {
+      "model": "e2",
+      "learning_rate": 0.001,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/e2/school-e2-gamma0.5-seed44",
+      "signature": {
+        "experiment": "E2",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BinaryFocalLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "focal_gamma": 0.5
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E2",
+          "model": {
+            "input_dim": 57,
+            "hidden_dims": [
+              128,
+              64
+            ],
+            "dropout": 0.1
+          },
+          "loss": "BinaryFocalLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "focal_gamma": 0.5
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 10,
+        "best_validation_ap": 0.1676136577421342,
+        "total_epoch_seconds": 70.25697773764841,
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.033990514412496405,
+            "validation_loss": 0.05500654581537191,
+            "validation_ap": 0.15569629405839816,
+            "seconds": 6.16118603409268,
+            "device": "cuda"
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.03134222408402057,
+            "validation_loss": 0.06219255456118337,
+            "validation_ap": 0.15957903922991656,
+            "seconds": 5.929363440955058,
+            "device": "cuda"
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.031049235426517975,
+            "validation_loss": 0.06507948161529266,
+            "validation_ap": 0.16044268793599648,
+            "seconds": 5.950213117990643,
+            "device": "cuda"
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.030837324535626515,
+            "validation_loss": 0.062369931486198495,
+            "validation_ap": 0.1661077719790793,
+            "seconds": 6.687201441964135,
+            "device": "cuda"
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.03065475830281181,
+            "validation_loss": 0.05765096568495253,
+            "validation_ap": 0.16740770097085042,
+            "seconds": 4.1546963029541075,
+            "device": "cuda"
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.0305165204124996,
+            "validation_loss": 0.059628573197188985,
+            "validation_ap": 0.16363074198985608,
+            "seconds": 4.156849568942562,
+            "device": "cuda"
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.030365927230935775,
+            "validation_loss": 0.0582300126249511,
+            "validation_ap": 0.16651441808849668,
+            "seconds": 4.156183833954856,
+            "device": "cuda"
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.030254680123189076,
+            "validation_loss": 0.05563128019471809,
+            "validation_ap": 0.16485724075290012,
+            "seconds": 4.149009379092604,
+            "device": "cuda"
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.03017511776914963,
+            "validation_loss": 0.05633630280753986,
+            "validation_ap": 0.16755864173884552,
+            "seconds": 4.1358641078695655,
+            "device": "cuda"
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.029999582483569744,
+            "validation_loss": 0.057664318393319945,
+            "validation_ap": 0.1676136577421342,
+            "seconds": 4.140883737010881,
+            "device": "cuda"
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.029918181311100498,
+            "validation_loss": 0.061673134114329044,
+            "validation_ap": 0.15998645360625635,
+            "seconds": 4.143037723843008,
+            "device": "cuda"
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.029798913727610236,
+            "validation_loss": 0.0597202320944852,
+            "validation_ap": 0.1629889331508354,
+            "seconds": 4.132272779941559,
+            "device": "cuda"
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.029734552917755935,
+            "validation_loss": 0.05777433263735124,
+            "validation_ap": 0.16173856299329414,
+            "seconds": 4.112022147048265,
+            "device": "cuda"
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.02966714918903926,
+            "validation_loss": 0.05642946734341166,
+            "validation_ap": 0.16253909720304072,
+            "seconds": 4.110373910050839,
+            "device": "cuda"
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.02950498485503192,
+            "validation_loss": 0.06064478275919576,
+            "validation_ap": 0.15788375936861423,
+            "seconds": 4.137820211937651,
+            "device": "cuda"
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "7e4a9d80075603a79a0de181e6e17ce2b5aa17e7436f8208d7c6dcbab5c76913",
+        "best.pt": "5045a44c185cceaf1b1f02d69fec97e4957afb31dbbbe28fc43aed7fad42ae04",
+        "last.pt": "1380397e13f2a0d9a5891c861ca3846ce042aa922473c6a4c0dd84b93184d70c"
+      }
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e3/lr0.0003-seed42",
+      "signature": {
+        "experiment": "E3",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "width": 75,
+          "num_blocks": 1
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "residual_mlp"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E3",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "width": 75,
+            "num_blocks": 1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "residual_mlp"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 12,
+        "best_validation_ap": 0.16980765250767782,
+        "total_epoch_seconds": 75.06871366268024,
+        "trainable_parameters": 15826,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 13514813,
+          "total_optimizer_steps": 52802
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9097731243004132,
+            "validation_loss": 0.4560428030166777,
+            "validation_ap": 0.1593457564674509,
+            "seconds": 4.415862655267119,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.852398985355294,
+            "validation_loss": 0.47289668597657336,
+            "validation_ap": 0.16401922869472577,
+            "seconds": 4.385497219860554,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.841232461896701,
+            "validation_loss": 0.3836631634586107,
+            "validation_ap": 0.1633084268064146,
+            "seconds": 4.407234244048595,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8347866303116809,
+            "validation_loss": 0.47966058341878975,
+            "validation_ap": 0.1635440802732455,
+            "seconds": 4.425105543807149,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8269929534952614,
+            "validation_loss": 0.4466234466819913,
+            "validation_ap": 0.16491350847680228,
+            "seconds": 4.42761766910553,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8189722334182966,
+            "validation_loss": 0.42956128813451444,
+            "validation_ap": 0.1656495495715975,
+            "seconds": 4.434665292967111,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8154816011437178,
+            "validation_loss": 0.44525575968880826,
+            "validation_ap": 0.16843883699394147,
+            "seconds": 4.450992190279067,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8118530829392034,
+            "validation_loss": 0.3662350609006988,
+            "validation_ap": 0.16930895566803159,
+            "seconds": 4.4323330777697265,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8068321054480808,
+            "validation_loss": 0.44299999961450287,
+            "validation_ap": 0.16860739427959495,
+            "seconds": 4.394922088831663,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.8019299146833173,
+            "validation_loss": 0.3740851516603198,
+            "validation_ap": 0.16940871419183354,
+            "seconds": 4.4590387172065675,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.797661074582029,
+            "validation_loss": 0.41520563747286665,
+            "validation_ap": 0.1634414987237757,
+            "seconds": 4.400104887783527,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.7906651616077153,
+            "validation_loss": 0.4221347886274115,
+            "validation_ap": 0.16980765250767782,
+            "seconds": 4.392240069806576,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7868985043837559,
+            "validation_loss": 0.44100915066466406,
+            "validation_ap": 0.16818440601734239,
+            "seconds": 4.413138756994158,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7808346864232206,
+            "validation_loss": 0.39943343467740966,
+            "validation_ap": 0.1676725792984199,
+            "seconds": 4.415798072237521,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7801481522283226,
+            "validation_loss": 0.42668572597210597,
+            "validation_ap": 0.16679036331760902,
+            "seconds": 4.40990385087207,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.7734617334370543,
+            "validation_loss": 0.42913846229979663,
+            "validation_ap": 0.16860140905057117,
+            "seconds": 4.410968440584838,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7667527058836362,
+            "validation_loss": 0.44184300552087374,
+            "validation_ap": 0.16972997197260697,
+            "seconds": 4.393290885258466,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15826,
+      "files_sha256": {
+        "metrics.json": "e6a048a216b599b582fbd4f1caa8675f61c03fef679ffe2f96ded3f0aa796384",
+        "best.pt": "a27c397bb29ca4bb102547a95322463cfbbf167fbb4b25f41cdaef81e4465092",
+        "last.pt": "c03b87ac151ab41dfe9a720134dbba6e3b2ded8c706847645c138ab631528709"
+      }
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.0003,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e3/lr0.0003-seed43",
+      "signature": {
+        "experiment": "E3",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "width": 75,
+          "num_blocks": 1
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "residual_mlp"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E3",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "width": 75,
+            "num_blocks": 1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "residual_mlp"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "epoch_limit",
+        "resumed_from": null,
+        "best_epoch": 17,
+        "best_validation_ap": 0.1695346380416413,
+        "total_epoch_seconds": 87.94280095305294,
+        "trainable_parameters": 15826,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15899780,
+          "total_optimizer_steps": 62120
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9074083163728177,
+            "validation_loss": 0.4763988587848534,
+            "validation_ap": 0.1608505256542807,
+            "seconds": 4.432045625988394,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8572028779442002,
+            "validation_loss": 0.3877128357387719,
+            "validation_ap": 0.16116157131342135,
+            "seconds": 4.403370834887028,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.843593522717459,
+            "validation_loss": 0.46966486743644237,
+            "validation_ap": 0.16011542264926656,
+            "seconds": 4.425317137036473,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8313309088030303,
+            "validation_loss": 0.46012909885527037,
+            "validation_ap": 0.1641363797534499,
+            "seconds": 4.402746615000069,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8249784398370033,
+            "validation_loss": 0.43702353286801354,
+            "validation_ap": 0.16170696575736498,
+            "seconds": 4.405806925147772,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8169058001441526,
+            "validation_loss": 0.45898527735727845,
+            "validation_ap": 0.16551821492511057,
+            "seconds": 4.386185972951353,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8115314803863704,
+            "validation_loss": 0.3761372188431705,
+            "validation_ap": 0.16773923052237558,
+            "seconds": 4.408546930644661,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8063179820641367,
+            "validation_loss": 0.4365199260608163,
+            "validation_ap": 0.16573898999676487,
+            "seconds": 4.373210607096553,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8006899851959559,
+            "validation_loss": 0.37311777415849356,
+            "validation_ap": 0.1679805873469185,
+            "seconds": 4.414687214419246,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.7957537688538332,
+            "validation_loss": 0.42587832894809113,
+            "validation_ap": 0.16257677159468026,
+            "seconds": 4.380390894133598,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.7900410229512581,
+            "validation_loss": 0.42372682315473964,
+            "validation_ap": 0.1680494455795522,
+            "seconds": 4.398800764232874,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.7894159320939016,
+            "validation_loss": 0.42528653539158995,
+            "validation_ap": 0.1678152069418562,
+            "seconds": 4.3922804719768465,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7827550461382106,
+            "validation_loss": 0.39651965500070413,
+            "validation_ap": 0.1693981797553464,
+            "seconds": 4.390422090888023,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7767478604630822,
+            "validation_loss": 0.4069860100164259,
+            "validation_ap": 0.16691325932920395,
+            "seconds": 4.397566095925868,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7754267510246957,
+            "validation_loss": 0.40537432807938306,
+            "validation_ap": 0.16904345916037739,
+            "seconds": 4.384691964369267,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.7668582309797881,
+            "validation_loss": 0.4588234191524163,
+            "validation_ap": 0.1686502015434654,
+            "seconds": 4.400319708976895,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7663099794438447,
+            "validation_loss": 0.41364265497060015,
+            "validation_ap": 0.1695346380416413,
+            "seconds": 4.411831891164184,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.7634860506120886,
+            "validation_loss": 0.4262467035350781,
+            "validation_ap": 0.16749311590894686,
+            "seconds": 4.386266856919974,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.7570628891445395,
+            "validation_loss": 0.4224117659850636,
+            "validation_ap": 0.1682438329831101,
+            "seconds": 4.375827520154417,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.7560468747584298,
+            "validation_loss": 0.43018390678784596,
+            "validation_ap": 0.1658713163416706,
+            "seconds": 4.372484831139445,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15826,
+      "files_sha256": {
+        "metrics.json": "f4379eb2bfe52611e52f23d89631924d64e466e5bf1f70fc2f2e88155b91479e",
+        "best.pt": "bf5f60877b6382803c503aeec804324c70a497ada90f0ae01f171a52616511eb",
+        "last.pt": "f4b75963ad41a9e549244d9f19946cf53177e342433b479df467493c5ee6e65c"
+      }
+    },
+    {
+      "model": "e3",
+      "learning_rate": 0.0003,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e3/lr0.0003-seed44",
+      "signature": {
+        "experiment": "E3",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "width": 75,
+          "num_blocks": 1
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "residual_mlp"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E3",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "width": 75,
+            "num_blocks": 1
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "residual_mlp"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 12,
+        "best_validation_ap": 0.16588921114906474,
+        "total_epoch_seconds": 78.75944358250126,
+        "trainable_parameters": 15826,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 13514813,
+          "total_optimizer_steps": 52802
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.915941603562996,
+            "validation_loss": 0.3749944993610451,
+            "validation_ap": 0.1542413743384089,
+            "seconds": 4.378986589610577,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8518770143228074,
+            "validation_loss": 0.4719847842999159,
+            "validation_ap": 0.15586446284811112,
+            "seconds": 4.403363557066768,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8398008143567629,
+            "validation_loss": 0.44723051932998753,
+            "validation_ap": 0.15804995316689674,
+            "seconds": 4.420557191129774,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8309501369528247,
+            "validation_loss": 0.4352640180283243,
+            "validation_ap": 0.15827684255077906,
+            "seconds": 4.403194545768201,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8245550932499175,
+            "validation_loss": 0.46531851575462946,
+            "validation_ap": 0.16011637342896864,
+            "seconds": 4.37512102490291,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8171882279233016,
+            "validation_loss": 0.38717776240262836,
+            "validation_ap": 0.1632295959552483,
+            "seconds": 4.388630733825266,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8124106410096167,
+            "validation_loss": 0.442967330071094,
+            "validation_ap": 0.16095065323107155,
+            "seconds": 4.37585249915719,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8066617008385818,
+            "validation_loss": 0.37478430574131244,
+            "validation_ap": 0.1638398051966327,
+            "seconds": 4.378391600213945,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8022804287582826,
+            "validation_loss": 0.4296844539165532,
+            "validation_ap": 0.16067213013932333,
+            "seconds": 4.400741400197148,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.7968348393009045,
+            "validation_loss": 0.4303454629667464,
+            "validation_ap": 0.16540299272411885,
+            "seconds": 4.376585122197866,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.7910213899556885,
+            "validation_loss": 0.4468632615597394,
+            "validation_ap": 0.16265787163097975,
+            "seconds": 4.415506494697183,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.7864174865339474,
+            "validation_loss": 0.4381543093818804,
+            "validation_ap": 0.16588921114906474,
+            "seconds": 4.408223509788513,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.7832938412384136,
+            "validation_loss": 0.43360758911980546,
+            "validation_ap": 0.16006730656991627,
+            "seconds": 4.398645607288927,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.7787546640331868,
+            "validation_loss": 0.4202639462966184,
+            "validation_ap": 0.16547546470023305,
+            "seconds": 5.854795667808503,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.7745442332117005,
+            "validation_loss": 0.46458988262081574,
+            "validation_ap": 0.1624678087748684,
+            "seconds": 5.292473813984543,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.7691621104604439,
+            "validation_loss": 0.41056122407168383,
+            "validation_ap": 0.16567847957712417,
+            "seconds": 5.295003581792116,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.7667404706485176,
+            "validation_loss": 0.45008336992078996,
+            "validation_ap": 0.1619099308704876,
+            "seconds": 5.19337064307183,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 15826,
+      "files_sha256": {
+        "metrics.json": "f0aea91c77bd3664d5ab7efb8fef389ca435fcc46f730a81358876c3f4542912",
+        "best.pt": "228c3d667ce78a34930c925e53f7a2a9479aebaa30545156cefafcdae71abe61",
+        "last.pt": "23f113a0a56115883edc363c85a41dbd1f1bb7531189c7b5c39f7a72c0a65485"
+      }
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e4/lr0.0003-seed42",
+      "signature": {
+        "experiment": "E4",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "oversampling_ratio": 0.1
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E4",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "oversampling_ratio": 0.1
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 3,
+        "best_validation_ap": 0.16694226401956394,
+        "total_epoch_seconds": 34.009112655650824,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 865522,
+          "fraud_presentations_per_epoch": 78684,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.10000025418192818,
+          "optimizer_steps_per_epoch": 3381,
+          "total_training_rows": 6924176,
+          "total_optimizer_steps": 27048
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.21607132283925026,
+            "validation_loss": 0.10777086262192989,
+            "validation_ap": 0.15785912416556985,
+            "seconds": 5.487962358165532,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.19935605548326282,
+            "validation_loss": 0.10889538055607204,
+            "validation_ap": 0.16423052272622188,
+            "seconds": 4.856816278304905,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.19563946817641958,
+            "validation_loss": 0.09973893875997189,
+            "validation_ap": 0.16694226401956394,
+            "seconds": 3.9568485468626022,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.1929057939794757,
+            "validation_loss": 0.09711901738244519,
+            "validation_ap": 0.1664286640337264,
+            "seconds": 3.9356408449821174,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.19069510091885045,
+            "validation_loss": 0.10139394700791689,
+            "validation_ap": 0.16543197188040595,
+            "seconds": 3.947882291395217,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.1887666147043148,
+            "validation_loss": 0.11351127801857688,
+            "validation_ap": 0.1627196673188977,
+            "seconds": 3.956037193071097,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.18694071075104784,
+            "validation_loss": 0.09751932793399849,
+            "validation_ap": 0.16235802315220993,
+            "seconds": 3.9360226108692586,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.18550331124013103,
+            "validation_loss": 0.1010181891187286,
+            "validation_ap": 0.1640899935213229,
+            "seconds": 3.9319025320000947,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "bd4c60a70047e8831704b10f91215d7d53139103db569cc06b293bde1eb8829d",
+        "best.pt": "bb86a71a7cbc23897bd3af7062dbd163ed88f477b65f8bc6df69ecc771e8f4ed",
+        "last.pt": "d24b1a8c3e5e7621897a43de2635e164a4507b15427cbbc29b9eda1f7e5bf784"
+      }
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.0003,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e4/lr0.0003-seed43",
+      "signature": {
+        "experiment": "E4",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "oversampling_ratio": 0.1
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E4",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "oversampling_ratio": 0.1
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 4,
+        "best_validation_ap": 0.17232716474628182,
+        "total_epoch_seconds": 49.49431792506948,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 865522,
+          "fraud_presentations_per_epoch": 78684,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.10000025418192818,
+          "optimizer_steps_per_epoch": 3381,
+          "total_training_rows": 7789698,
+          "total_optimizer_steps": 30429
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.21623670751404722,
+            "validation_loss": 0.10339641307648906,
+            "validation_ap": 0.15933452159978223,
+            "seconds": 4.802906774915755,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.20038842867228296,
+            "validation_loss": 0.09833097091666095,
+            "validation_ap": 0.16609507843470828,
+            "seconds": 5.283467190340161,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.19649347988294763,
+            "validation_loss": 0.09179412477915831,
+            "validation_ap": 0.1708817627547585,
+            "seconds": 5.9346747868694365,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.1939098378706255,
+            "validation_loss": 0.09430590513965521,
+            "validation_ap": 0.17232716474628182,
+            "seconds": 5.928300163242966,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.191510796915229,
+            "validation_loss": 0.1157656621424045,
+            "validation_ap": 0.1645513736632854,
+            "seconds": 5.864608159288764,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.1896110211141974,
+            "validation_loss": 0.09088900226185762,
+            "validation_ap": 0.16938908165006472,
+            "seconds": 5.388059468008578,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.18753425407150487,
+            "validation_loss": 0.09982540594271572,
+            "validation_ap": 0.1668241890174657,
+            "seconds": 6.072928556241095,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.18573348119752559,
+            "validation_loss": 0.09596706445160619,
+            "validation_ap": 0.16866627100925824,
+            "seconds": 5.424527117051184,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.18416658915909237,
+            "validation_loss": 0.0896657240798766,
+            "validation_ap": 0.16577575642692222,
+            "seconds": 4.7948457091115415,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "af9b4b2e1fe637333d0dee0da3bfbbc3693a78c492f28014e290cdcb91c59f25",
+        "best.pt": "4a09960c4998427cfc25671d486b6995234cbe0e64f17d1b7abef7cc8c17c38f",
+        "last.pt": "66003faa577e81563c87a67e1e91d1000bdf504a7953f7fef2717dd9a42a8b83"
+      }
+    },
+    {
+      "model": "e4",
+      "learning_rate": 0.0003,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e4/lr0.0003-seed44",
+      "signature": {
+        "experiment": "E4",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "hidden_dims": [
+            128,
+            64
+          ]
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "oversampling_ratio": 0.1
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E4",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "hidden_dims": [
+              128,
+              64
+            ]
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "oversampling_ratio": 0.1
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 2,
+        "best_validation_ap": 0.16557947325056624,
+        "total_epoch_seconds": 35.103962843772024,
+        "trainable_parameters": 15745,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 865522,
+          "fraud_presentations_per_epoch": 78684,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.10000025418192818,
+          "optimizer_steps_per_epoch": 3381,
+          "total_training_rows": 6058654,
+          "total_optimizer_steps": 23667
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.21548666993073173,
+            "validation_loss": 0.09138602053016594,
+            "validation_ap": 0.15911265671058863,
+            "seconds": 4.527004711329937,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.20020552256587867,
+            "validation_loss": 0.0946626472427739,
+            "validation_ap": 0.16557947325056624,
+            "seconds": 4.584059159271419,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.1966493409077457,
+            "validation_loss": 0.09667764576925486,
+            "validation_ap": 0.1640219566692394,
+            "seconds": 5.459410558920354,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.19410185633554586,
+            "validation_loss": 0.105782996099113,
+            "validation_ap": 0.16077766459072096,
+            "seconds": 5.468022086191922,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.1917330241746368,
+            "validation_loss": 0.08959349904204691,
+            "validation_ap": 0.16348079454317677,
+            "seconds": 5.5250576618127525,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.18994887707414054,
+            "validation_loss": 0.09756353754178544,
+            "validation_ap": 0.1637166006025654,
+            "seconds": 5.335688649211079,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.18797414464896858,
+            "validation_loss": 0.09976496597935608,
+            "validation_ap": 0.1627810972111536,
+            "seconds": 4.20472001703456,
+            "device": "cuda",
+            "training_rows": 865522,
+            "fraud_presentations": 78684,
+            "optimizer_steps": 3381
+          }
+        ]
+      },
+      "trainable_parameters": 15745,
+      "files_sha256": {
+        "metrics.json": "d1c2b8894caec08da03d346e69c51d37e56696a6a03188e115007f147e5b487f",
+        "best.pt": "2058cdf46b8b8da145602c0896b9f2f2b00c889b1a35aabc0b1c80bd6c16bde8",
+        "last.pt": "1c91f1edad332f0a322ff2359571658ded4b1edb9d7ab28dbe946fe92561bf46"
+      }
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.0001,
+      "seed": 42,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e5/lr0.0001-seed42",
+      "signature": {
+        "experiment": "E5",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "d_token": 32,
+          "n_heads": 4,
+          "num_blocks": 2,
+          "ffn_hidden": 48,
+          "residual_dropout": 0.0
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 42,
+        "batch_size": 256,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "ft_transformer"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E5",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "d_token": 32,
+            "n_heads": 4,
+            "num_blocks": 2,
+            "ffn_hidden": 48,
+            "residual_dropout": 0.0
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 42,
+          "batch_size": 256,
+          "learning_rate": 0.0001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "ft_transformer"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 9,
+        "best_validation_ap": 0.18302346469604613,
+        "total_epoch_seconds": 410.51341474382207,
+        "trainable_parameters": 21889,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 11129846,
+          "total_optimizer_steps": 43484
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9760107239097969,
+            "validation_loss": 0.5709247369621996,
+            "validation_ap": 0.15893340976871756,
+            "seconds": 32.621173647698015,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8620396510747014,
+            "validation_loss": 0.46480930635548406,
+            "validation_ap": 0.1561872852999866,
+            "seconds": 32.268034409265965,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8489156154782602,
+            "validation_loss": 0.29450838033612176,
+            "validation_ap": 0.17372188591236307,
+            "seconds": 30.894896354991943,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8387096624143351,
+            "validation_loss": 0.42258638497305623,
+            "validation_ap": 0.17505259761394665,
+            "seconds": 28.088804968167096,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8354019934540725,
+            "validation_loss": 0.529214469006354,
+            "validation_ap": 0.1761880648287618,
+            "seconds": 29.2160191712901,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8302107710760157,
+            "validation_loss": 0.4687280556888642,
+            "validation_ap": 0.1774239431058654,
+            "seconds": 29.175786709412932,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8257224211910671,
+            "validation_loss": 0.44112456963706076,
+            "validation_ap": 0.17868186556046337,
+            "seconds": 29.988210580777377,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.824987533000162,
+            "validation_loss": 0.4614853233542018,
+            "validation_ap": 0.1797204948377071,
+            "seconds": 29.008198264054954,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8211559493637725,
+            "validation_loss": 0.3852734848990277,
+            "validation_ap": 0.18302346469604613,
+            "seconds": 28.432154478039593,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.8173794829038348,
+            "validation_loss": 0.34862165398017936,
+            "validation_ap": 0.18147578775001566,
+            "seconds": 27.829158667940646,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.8174355001088183,
+            "validation_loss": 0.38561834908168297,
+            "validation_ap": 0.17919183249975754,
+            "seconds": 28.640291498042643,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.8176061369251443,
+            "validation_loss": 0.38801390047468703,
+            "validation_ap": 0.18103753402220685,
+            "seconds": 26.672375133261085,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.8125297449961714,
+            "validation_loss": 0.4837554054701613,
+            "validation_ap": 0.17935660053322675,
+            "seconds": 27.270169096067548,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.8151150786008567,
+            "validation_loss": 0.44269430345309646,
+            "validation_ap": 0.1781322073321159,
+            "seconds": 30.40814176481217,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 21889,
+      "files_sha256": {
+        "metrics.json": "8ed84728ccd9600cbbc1e9b012dbad1d2ae3df46faf7f8bdb9b13c36bb81d6ba",
+        "best.pt": "70af5789fa17c31eb1010e0073c5df13d18c3bc861b6e9a4530242807859a347",
+        "last.pt": "849c827efed807ceeb6efbe71e7a03c1397814a91fa178de8aa1a30903efa8b2"
+      }
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.0001,
+      "seed": 43,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e5/lr0.0001-seed43",
+      "signature": {
+        "experiment": "E5",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "d_token": 32,
+          "n_heads": 4,
+          "num_blocks": 2,
+          "ffn_hidden": 48,
+          "residual_dropout": 0.0
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 43,
+        "batch_size": 256,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "ft_transformer"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E5",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "d_token": 32,
+            "n_heads": 4,
+            "num_blocks": 2,
+            "ffn_hidden": 48,
+            "residual_dropout": 0.0
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 43,
+          "batch_size": 256,
+          "learning_rate": 0.0001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "ft_transformer"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "early_stopping",
+        "resumed_from": null,
+        "best_epoch": 14,
+        "best_validation_ap": 0.1832611447221504,
+        "total_epoch_seconds": 277.5219450495206,
+        "trainable_parameters": 21889,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15104791,
+          "total_optimizer_steps": 59014
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9694768065668276,
+            "validation_loss": 0.5419055606502284,
+            "validation_ap": 0.1482471351042081,
+            "seconds": 15.59573785867542,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.8656725598539002,
+            "validation_loss": 0.2995151822057034,
+            "validation_ap": 0.16934237656595916,
+            "seconds": 14.238067619968206,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8468630967542108,
+            "validation_loss": 0.4340029451592453,
+            "validation_ap": 0.17458492181697743,
+            "seconds": 14.366814887616783,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8419116662129401,
+            "validation_loss": 0.5054298131946064,
+            "validation_ap": 0.175785243265186,
+            "seconds": 14.267952549736947,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8341914778402542,
+            "validation_loss": 0.46883989322265746,
+            "validation_ap": 0.17711382739711515,
+            "seconds": 14.517350045964122,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.8291866836710216,
+            "validation_loss": 0.43939803581373216,
+            "validation_ap": 0.17819833198693474,
+            "seconds": 14.233062447980046,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.827740926366366,
+            "validation_loss": 0.46986088316941893,
+            "validation_ap": 0.17827532823719922,
+            "seconds": 14.52927435003221,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8246502856695156,
+            "validation_loss": 0.41582675735658287,
+            "validation_ap": 0.18065071490080206,
+            "seconds": 14.052660679910332,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.8215225590233636,
+            "validation_loss": 0.3447079152611619,
+            "validation_ap": 0.1794373371527725,
+            "seconds": 14.63956258725375,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.8210566454247539,
+            "validation_loss": 0.3688404442299295,
+            "validation_ap": 0.18082547918423247,
+            "seconds": 15.455014471895993,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.8210405126529505,
+            "validation_loss": 0.3927572444538668,
+            "validation_ap": 0.18085823656889377,
+            "seconds": 14.22788304882124,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.8160362999152795,
+            "validation_loss": 0.49080344389885205,
+            "validation_ap": 0.18119451792984848,
+            "seconds": 14.564275476150215,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.8164117783396313,
+            "validation_loss": 0.4584265590313579,
+            "validation_ap": 0.17969541259946678,
+            "seconds": 14.487730716820806,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.8146324314725397,
+            "validation_loss": 0.3567654695963861,
+            "validation_ap": 0.1832611447221504,
+            "seconds": 15.12236414803192,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.813475475776154,
+            "validation_loss": 0.43202859589787473,
+            "validation_ap": 0.181635341288979,
+            "seconds": 14.778640654869378,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.8134586999090565,
+            "validation_loss": 0.4761132829248901,
+            "validation_ap": 0.18062161892180767,
+            "seconds": 15.582625803072006,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.8121202188453304,
+            "validation_loss": 0.39564170333357146,
+            "validation_ap": 0.18143632124980325,
+            "seconds": 14.542462722864002,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.8110627998936564,
+            "validation_loss": 0.4738856676097241,
+            "validation_ap": 0.1822586287659398,
+            "seconds": 14.163630209863186,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.8091738322221868,
+            "validation_loss": 0.46468805098584764,
+            "validation_ap": 0.18082808551661345,
+            "seconds": 14.15683476999402,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 21889,
+      "files_sha256": {
+        "metrics.json": "1c5de321f8fbf2a5521873d65922c773048f8b9a70934d0eb0e87306c7fd8943",
+        "best.pt": "45a677009517764131a950502b017c98f1cbf883d0b74f0817535e9c8940a021",
+        "last.pt": "44c5ad8fde63f9cf3d66e8a21daa758245becbb4f5469597bccfcad1926d234c"
+      }
+    },
+    {
+      "model": "e5",
+      "learning_rate": 0.0001,
+      "seed": 44,
+      "run_dir": "/Users/hwangjeonghyun/Desktop/github/bank-account-fraud-detection/checkpoints/lr-search/e5/lr0.0001-seed44",
+      "signature": {
+        "experiment": "E5",
+        "model": {
+          "input_dim": 57,
+          "dropout": 0.1,
+          "d_token": 32,
+          "n_heads": 4,
+          "num_blocks": 2,
+          "ffn_hidden": 48,
+          "residual_dropout": 0.0
+        },
+        "loss": "BCEWithLogitsLoss",
+        "optimizer": "AdamW",
+        "seed": 44,
+        "batch_size": 256,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 5,
+        "mixed_precision": "off",
+        "mode": "full",
+        "rows": {
+          "train": 794989,
+          "validation": 108168
+        },
+        "data": {
+          "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+          "files_sha256": {
+            "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+            "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+            "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+            "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+            "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+          }
+        },
+        "pos_weight": 96.53269537480064,
+        "architecture": "ft_transformer"
+      },
+      "metrics": {
+        "mode": "full",
+        "device": "cuda",
+        "torch_version": "2.10.0+cu130",
+        "signature": {
+          "experiment": "E5",
+          "model": {
+            "input_dim": 57,
+            "dropout": 0.1,
+            "d_token": 32,
+            "n_heads": 4,
+            "num_blocks": 2,
+            "ffn_hidden": 48,
+            "residual_dropout": 0.0
+          },
+          "loss": "BCEWithLogitsLoss",
+          "optimizer": "AdamW",
+          "seed": 44,
+          "batch_size": 256,
+          "learning_rate": 0.0001,
+          "weight_decay": 0.0001,
+          "patience": 5,
+          "mixed_precision": "off",
+          "mode": "full",
+          "rows": {
+            "train": 794989,
+            "validation": 108168
+          },
+          "data": {
+            "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+            "files_sha256": {
+              "feature_mapping.json": "c3517f8e77862298348c7579fe97cb23ffda53ed0bd8a5e5922dd2b38588cc33",
+              "train_X.npy": "4fd7614f88195a426ac31ef2e7d4aea690447a1614c47328700d2f974917fbef",
+              "train_y.npy": "aeb29ea7c9900a3b9410faddd94b03bdeef9b70fa83e8ce46e224abffd9ade54",
+              "validation_X.npy": "b897773c316673e39342a50acbf246d6492c0563789196a710c4f3a60cda7bff",
+              "validation_y.npy": "1b38a37ab6fb5bb1af8eea0f05f4b45d051f12066c73826b4a6b363fd69fbbd4"
+            }
+          },
+          "pos_weight": 96.53269537480064,
+          "architecture": "ft_transformer"
+        },
+        "requested_epochs": 20,
+        "stop_reason": "epoch_limit",
+        "resumed_from": null,
+        "best_epoch": 18,
+        "best_validation_ap": 0.18557474657102546,
+        "total_epoch_seconds": 289.63815350225195,
+        "trainable_parameters": 21889,
+        "training_work": {
+          "original_train_rows": 794989,
+          "rows_per_epoch": 794989,
+          "fraud_presentations_per_epoch": 8151,
+          "normal_presentations_per_epoch": 786838,
+          "actual_fraud_to_normal_ratio": 0.010359184482701648,
+          "optimizer_steps_per_epoch": 3106,
+          "total_training_rows": 15899780,
+          "total_optimizer_steps": 62120
+        },
+        "splits": {
+          "train": {
+            "rows": 794989,
+            "fraud_count": 8151
+          },
+          "validation": {
+            "rows": 108168,
+            "fraud_count": 1450
+          }
+        },
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.9607539464808157,
+            "validation_loss": 0.3248367597189945,
+            "validation_ap": 0.1703569120834854,
+            "seconds": 14.536841777618974,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.862592220594977,
+            "validation_loss": 0.4709095233851182,
+            "validation_ap": 0.1705370308068321,
+            "seconds": 14.365795131772757,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.8476197555080123,
+            "validation_loss": 0.5319963935193698,
+            "validation_ap": 0.1726853511773248,
+            "seconds": 14.29651004076004,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.8403311209212309,
+            "validation_loss": 0.5093507899898422,
+            "validation_ap": 0.17623210182614682,
+            "seconds": 14.212778268847615,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.8355070767201082,
+            "validation_loss": 0.4470381448187954,
+            "validation_ap": 0.1770674322098655,
+            "seconds": 14.378996912855655,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.831586778963148,
+            "validation_loss": 0.4281752047921574,
+            "validation_ap": 0.17794432033366422,
+            "seconds": 14.388606315944344,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.8275817287266348,
+            "validation_loss": 0.40357994623512533,
+            "validation_ap": 0.1809212801054709,
+            "seconds": 14.276454058941454,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.8251807838813129,
+            "validation_loss": 0.3520714087133074,
+            "validation_ap": 0.17835492973941994,
+            "seconds": 14.613878466654569,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.824787778709624,
+            "validation_loss": 0.3498172494299392,
+            "validation_ap": 0.18006793826988435,
+            "seconds": 14.489401506260037,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.8230790214735241,
+            "validation_loss": 0.3753859686076522,
+            "validation_ap": 0.1811825368137983,
+            "seconds": 14.720730228815228,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.8171136328726495,
+            "validation_loss": 0.47795651425589525,
+            "validation_ap": 0.1819652281728171,
+            "seconds": 14.866623274981976,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.8189881311690701,
+            "validation_loss": 0.47517417040319804,
+            "validation_ap": 0.18117953130313694,
+            "seconds": 14.383345358073711,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.8169113424070593,
+            "validation_loss": 0.3876199279939024,
+            "validation_ap": 0.18296922238239602,
+            "seconds": 14.50468123331666,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.8183068781111774,
+            "validation_loss": 0.414449179250102,
+            "validation_ap": 0.18268450243068124,
+            "seconds": 14.141881094314158,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.8146956892999531,
+            "validation_loss": 0.48125822771478094,
+            "validation_ap": 0.18389879545283722,
+            "seconds": 14.436327781993896,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 16,
+            "train_loss": 0.8138540479167226,
+            "validation_loss": 0.40294649334104093,
+            "validation_ap": 0.18480309676208334,
+            "seconds": 14.518085580784827,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 17,
+            "train_loss": 0.8136052428705799,
+            "validation_loss": 0.5118932291676894,
+            "validation_ap": 0.1829543780847607,
+            "seconds": 14.613424407318234,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 18,
+            "train_loss": 0.8121077170319845,
+            "validation_loss": 0.45035054274639,
+            "validation_ap": 0.18557474657102546,
+            "seconds": 14.621833784971386,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 19,
+            "train_loss": 0.8119486526529137,
+            "validation_loss": 0.5249425860941652,
+            "validation_ap": 0.18418751330837055,
+            "seconds": 14.923927059862763,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          },
+          {
+            "epoch": 20,
+            "train_loss": 0.8106300806913405,
+            "validation_loss": 0.37742188825699696,
+            "validation_ap": 0.18473219090665519,
+            "seconds": 14.348031218163669,
+            "device": "cuda",
+            "training_rows": 794989,
+            "fraud_presentations": 8151,
+            "optimizer_steps": 3106
+          }
+        ]
+      },
+      "trainable_parameters": 21889,
+      "files_sha256": {
+        "metrics.json": "d736df96ccd6c2011c3d482099de243c8c6965bad99be69f81ebfc0853775f5d",
+        "best.pt": "d95a4fd83357292e1e92798733f7dbdd12f70ea3874073d4c340c94d013962c2",
+        "last.pt": "a230fd071ee86aa8ead38f8c9155650a8a5929c9bba4131a0013f01f27ecfb1b"
+      }
+    }
+  ]
+}
