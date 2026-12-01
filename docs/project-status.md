@@ -1,6 +1,6 @@
 # BAF 프로젝트 진행 기록과 평가 계획
 
-2026년 12월 1일 선정 학습률의 세 시드 Validation 평가 후 모델과 임계값을 고정하고, 로컬에서 여섯 모델의 최종 Test 평가를 마쳤습니다. Validation에서 선정한 E5 FT-Transformer가 Test에서도 가장 높은 평균 AP와 ROC-AUC를 기록했습니다. 실제 Test FPR은 모델마다 달라 Recall만으로 우열을 비교하지 않습니다. 기존 중간발표 결과와 E1의 XAI를 보존했고, E5의 오류 특성·Integrated Gradients·표본 및 기준점 민감도 분석까지 로컬에서 마쳤습니다. 남은 제출 준비는 발표 자료 구성과 실제 음독 리허설입니다.
+2026년 12월 1일 선정 학습률의 세 시드 Validation 평가 후 모델과 임계값을 고정하고, 로컬에서 여섯 모델의 최종 Test 평가를 마쳤습니다. Validation에서 선정한 E5 FT-Transformer가 Test에서도 가장 높은 평균 AP와 ROC-AUC를 기록했습니다. 실제 Test FPR은 모델마다 달라 Recall만으로 우열을 비교하지 않습니다. 기존 중간발표 결과와 E1의 XAI를 보존했고, E5의 오류 특성·Integrated Gradients·표본 및 기준점 민감도 분석까지 로컬에서 마쳤습니다. 추가로 Validation 오탐률 상한 1%·2%·3%·4%·5%의 운영 효율을 비교했습니다. 남은 제출 준비는 발표 자료 구성과 실제 음독 리허설입니다.
 
 이 문서는 진행 상황과 제출 준비를 기록합니다. 전체 연구 결과는 [최종 보고서](final-report.md), 15분 구성과 발표 원고는 [기말 발표 원고](final-presentation.md)에 있습니다. 최종 설명 분석의 근거는 [오류·XAI 보고서](../results/reference/final-analysis/report.md)에 있습니다. 최신 평가는 [최종 Test 보고서](../results/reference/final-test/report.md)와 원본 JSON·CSV를 참조합니다. 모델과 임계값 선정 근거는 [선정 학습률 Validation 보고서](../results/reference/selected-lr-comparison/report.md)에 보존합니다. [공통 학습률 보고서](../results/reference/fixed-lr-comparison/report.md)는 학습률 0.001 조건의 비교로 보존합니다. 기존 [손실함수 실행 기록](../results/reference/mlp-loss-comparison/runs.json)과 [모델 구조 실행 기록](../results/reference/mlp-architecture-comparison/runs.json)도 유지합니다.
 
@@ -18,6 +18,7 @@
 | 최종 Test 평가 | 고정한 18개 체크포인트와 임계값 36개를 월 7에 적용했습니다. | [Test 보고서](../results/reference/final-test/report.md)에 실제 FPR과 탐지율, 월별 비교 및 검증 근거를 기록했습니다. |
 | 최종 오류·XAI | 전체 Test의 판정 유형별 특성 분포와 고정 모델의 658건 기여도를 분석했습니다. | [분석 보고서](../results/reference/final-analysis/report.md)에 네 대표 사례와 표본·기준점 민감도 및 수치 오차를 저장했습니다. |
 | 최종 문서 | 연구 보고서와 15분 발표 구성·원고를 작성했습니다. | [발표 원고](final-presentation.md)의 시간표는 리허설 목표이며 실제 발표 시간 확인은 남아 있습니다. |
+| 추가 Validation 운영 효율 | FT-Transformer의 다섯 FPR 상한과 세 시드에서 탐지·오탐 증가를 비교했습니다. | [운영 효율 보고서](../results/reference/threshold-sensitivity/report.md)에 구간별 효율과 비용 조건별 후보를 기록했습니다. 기존 Test 결과는 유지했습니다. |
 
 ## 데이터와 학습 조건
 
