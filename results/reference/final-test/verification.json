@@ -1,0 +1,22 @@
+{
+  "training_updates_blocked": true,
+  "threshold_selection_blocked": true,
+  "freeze_required_before_test_access": true,
+  "test_only_inference_calls": 18,
+  "inference_rows_per_run": 96843,
+  "opened_numpy_files": [
+    "test_X.npy",
+    "test_row_ids.npy",
+    "test_y.npy",
+    "train_X.npy",
+    "train_row_ids.npy",
+    "train_y.npy",
+    "validation_X.npy",
+    "validation_row_ids.npy",
+    "validation_y.npy"
+  ],
+  "protected_file_count": 346,
+  "protected_files_unchanged": true,
+  "run_count": 18,
+  "threshold_count": 36
+}

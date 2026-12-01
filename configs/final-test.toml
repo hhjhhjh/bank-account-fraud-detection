@@ -1,0 +1,4 @@
+validation_config = "configs/selected-lr-validation.toml"
+output_dir = "results/reference/final-test"
+device = "cpu"
+batch_size = 256
