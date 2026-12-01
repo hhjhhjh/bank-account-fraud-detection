@@ -283,6 +283,17 @@ MPLCONFIGDIR=/tmp/baf-mpl PYTHONPATH=src python -m baf.test_plots
 
 Git에서 제외한 데이터·가중치·행별 예측 NPZ는 별도로 준비합니다. 집계 파일만 받은 환경에서의 재현은 보고서의 새 출력 경로 절차를 따릅니다. 최종 XAI 대상은 Test 전에 Validation에서 정한 모델과 시드를 유지합니다.
 
+## Validation 오탐률 상한별 운영 효율
+
+완료된 선정 학습률 Validation 예측값에서 FT-Transformer의 세 시드와 FPR 상한 1%·2%·3%·4%·5%를 비교합니다. 설정은 `configs/threshold-sensitivity.toml`에 있습니다. 새 학습·추론·Test 분석 없이 조건별 지표와 추가 탐지 한 건당 정상 오탐 증가를 계산합니다.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONPATH=src python -m baf.threshold_sensitivity
+MPLCONFIGDIR=/tmp/baf-mpl PYTHONPATH=src python -m baf.threshold_plots
+```
+
+[운영 효율 보고서](results/reference/threshold-sensitivity/report.md)에 세 시드 평균·표본 표준편차, 구간별 추가 탐지·오탐, 비용 비율에 따른 후보 해석과 그래프를 저장합니다. 기존 Test 평가 이후 추가한 Validation 분석이며 원래 모델·임계값·XAI 기준은 유지합니다. 비용이나 검토량 기준 없이 최적 비율을 자동 선정하지 않습니다.
+
 ## 최종 오류 분석과 Integrated Gradients
 
 완료된 Test 결과와 같은 원본 Base.csv·전처리 배열·체크포인트를 사용합니다. `configs/final-analysis.toml`에서 표본 수와 수치 적분 설정을 관리합니다. Test 전에 정한 모델·시드·임계값·사기 logit·Train 평균 기준점을 유지하며 새 모델을 학습하지 않습니다.

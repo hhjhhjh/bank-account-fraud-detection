@@ -1,0 +1,37 @@
+{
+  "inputs": {
+    "validation_manifest_sha256": "77c6adf0245a7b0000895bda07d47c5dbcd61d8f5ac2d81ae368123995802baf",
+    "validation_report_sha256": "6a3f8a4063c00fce33b192ea5c0c4688ee92d6ceb36827b17114fa344a927c4e",
+    "prediction_sha256": {
+      "predictions/e5-lr0.0001-seed42.npz": "0cda3ab57d166739e40f7376cc0560ad22358f2d4411f3b78c46d98102d0a3e5",
+      "predictions/e5-lr0.0001-seed43.npz": "821dbcc78e80753c1780d47281d5a2b04422465362cfcc3b2be149d1207d4195",
+      "predictions/e5-lr0.0001-seed44.npz": "ca848dd2c183282700feb07698a1605725bfadb5c187a7f2cb6018c7cc72e67b"
+    },
+    "model": "E5",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "fpr_caps": [
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05
+    ],
+    "numpy_version": "2.4.6",
+    "scikit_learn_version": "1.9.1",
+    "code_sha256": {
+      "threshold_sensitivity.py": "ac252daea7c3b9ac2a3c7d7a91f604dddc583e9adc10521897164031276468a6",
+      "evaluation.py": "5a4a03cd3444db57a8922233b14825c1a6e34c7b50e266301319e8de009129ea"
+    }
+  },
+  "artifact_sha256": {
+    "by_seed.csv": "94af67ba0d29e56765b169470d57c15856e5273dd9276f5f3bd383f4d464bd8b",
+    "marginal_by_seed.csv": "ac5c32a6e8651ec438a76f1d61ae1171383eabda167ac4290ab2b47a0345fd9b",
+    "marginal_summary.csv": "a2eb5e1d682e0d613a66041f19aeb56cfaf63c6c70cf9dc734294436366c936d",
+    "operating_points.csv": "d4d784fe8f31b06e698c47f5f1b4519a02512208ebf060a2bbdc489e242196e1",
+    "summary.json": "021a7c3c0488a74d42276381b21673d4f6a664ac1dd77e8f5b2e0bbf1cfe1c60"
+  }
+}
