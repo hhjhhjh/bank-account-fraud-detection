@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "test_manifest_sha256": "7d2fa3f54ba8dd1812f42f8ef4981921947a950e60bb5240f02ced347b5f8c4d",
+    "test_report_sha256": "dddc6056e8f182e70ccf2002918339a3a4d6b322de3d814a15e84017b6c17e12",
+    "checkpoint_sha256": "70af5789fa17c31eb1010e0073c5df13d18c3bc861b6e9a4530242807859a347",
+    "source_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+    "device": "cpu",
+    "torch_version": "2.15.0",
+    "captum_version": "0.9.0",
+    "code_sha256": {
+      "final_analysis.py": "0d53b9738a6748e05ac121bb0e90f3c3074a6b9e1b6028dfa9aa43717fcbaeae",
+      "xai.py": "14a48e602eb93e5df277c0a8b0b84f1f60035dd4bc6923d9e3b64162b87bde18",
+      "xai_cohorts.py": "d83491065ce62b53b6708f3b131b7026b9566b6e12d6ccd24a589b3622d2201f"
+    },
+    "settings": {
+      "sampling_seed": 42,
+      "global_rows": 256,
+      "cohort_rows": 100,
+      "sensitivity_per_group": 8,
+      "explain_batch_size": 8,
+      "initial_steps": 64,
+      "max_steps": 2048,
+      "internal_batch_size": 64,
+      "completeness_atol": 0.01,
+      "completeness_rtol": 0.01
+    }
+  },
+  "artifact_sha256": {
+    "analysis_settings.json": "4b41b9f83ac2e5570bfdc7f4816658ec863eb2bd67da327f74671eefbd999f90",
+    "attributions.npz": "f38ddf088d0d64dfc7b017e05265a90f46eda405252c0866d21f1aadec02e78a",
+    "baseline_sensitivity.csv": "25a074efd8f3eb339500220c56c698af62289832364980e15743a81744517c9f",
+    "categorical_error_profiles.csv": "b69de0e27b4bce6643d0099b8804888ba498b77fc9bb2270cb32ddf9c8861349",
+    "cohort_importance.csv": "d5c1980d4769b0f904128a3917027c8089716f6782161cd4972b2f2c987a2137",
+    "global_importance.csv": "d33dd17fada7a0fb0d3e79bd1254054482521b0d72a16e6454651d272fca9c38",
+    "numeric_error_profiles.csv": "99026b4dc3c165f32b7ef38ddd902585186c9555ef7097062da520f15a3222d5",
+    "summary.json": "3a80198a43582e9d2fe8d8fe68e18eac0404aad586fcf82cecd0a452558d3085",
+    "transformed_importance.csv": "920823f262bb5cf1cb2fc8a76419d714d055be4323aee4f3f3db434882691485"
+  }
+}

@@ -1,0 +1,16 @@
+test_config = "configs/final-test.toml"
+raw_csv = "data/raw/Base.csv"
+output_dir = "results/reference/final-analysis"
+device = "cpu"
+
+[xai]
+sampling_seed = 42
+global_rows = 256
+cohort_rows = 100
+sensitivity_per_group = 8
+explain_batch_size = 8
+initial_steps = 64
+max_steps = 2048
+internal_batch_size = 64
+completeness_atol = 0.01
+completeness_rtol = 0.01
