@@ -1,8 +1,8 @@
 # BAF 프로젝트 진행 기록과 평가 계획
 
-2026년 11월 26일 기준으로 여섯 모델의 학습률 0.001·세 시드 전체 학습과 Validation 비교를 마쳤습니다. 현재 조건에서는 FT-Transformer가 평균 AP와 FPR 1%·5% 조건의 평균 Recall에서 가장 높았습니다. 기존 중간발표 결과와 E1의 XAI는 보존합니다. 제한적 학습률 탐색 도구를 준비했으며, 탐색과 최종 Test 평가는 아직 실행하지 않았습니다.
+2026년 12월 1일 선정 학습률의 세 시드 Validation 평가 후 모델과 임계값을 고정하고, 로컬에서 여섯 모델의 최종 Test 평가를 마쳤습니다. Validation에서 선정한 E5 FT-Transformer가 Test에서도 가장 높은 평균 AP와 ROC-AUC를 기록했습니다. 실제 Test FPR은 모델마다 달라 Recall만으로 우열을 비교하지 않습니다. 기존 중간발표 결과와 E1의 XAI를 보존했고, E5의 오류 특성·Integrated Gradients·표본 및 기준점 민감도 분석까지 로컬에서 마쳤습니다. 남은 제출 준비는 발표 자료 구성과 실제 음독 리허설입니다.
 
-이 문서는 현재 진행 상황과 남은 작업을 기록합니다. 최신 비교는 [공통 학습률 보고서](../results/reference/fixed-lr-comparison/report.md)와 그 안의 원본 JSON·CSV를 참조합니다. 기존 [손실함수 실행 기록](../results/reference/mlp-loss-comparison/runs.json)과 [모델 구조 실행 기록](../results/reference/mlp-architecture-comparison/runs.json)도 유지합니다.
+이 문서는 진행 상황과 제출 준비를 기록합니다. 전체 연구 결과는 [최종 보고서](final-report.md), 15분 구성과 발표 원고는 [기말 발표 원고](final-presentation.md)에 있습니다. 최종 설명 분석의 근거는 [오류·XAI 보고서](../results/reference/final-analysis/report.md)에 있습니다. 최신 평가는 [최종 Test 보고서](../results/reference/final-test/report.md)와 원본 JSON·CSV를 참조합니다. 모델과 임계값 선정 근거는 [선정 학습률 Validation 보고서](../results/reference/selected-lr-comparison/report.md)에 보존합니다. [공통 학습률 보고서](../results/reference/fixed-lr-comparison/report.md)는 학습률 0.001 조건의 비교로 보존합니다. 기존 [손실함수 실행 기록](../results/reference/mlp-loss-comparison/runs.json)과 [모델 구조 실행 기록](../results/reference/mlp-architecture-comparison/runs.json)도 유지합니다.
 
 ## 진행 상황
 
@@ -14,7 +14,10 @@
 | Phase 4 모델 구조 | 파라미터 수를 비슷하게 맞춘 Residual MLP를 구현했습니다. | [구조 비교 보고서](../results/reference/mlp-architecture-comparison/report.md)에 E1·E3 비교를 기록했습니다. |
 | 중간발표 Validation·초기 XAI | B0~E3의 FPR 1%·5% 평가와 E1 IG를 실행했습니다. | [분석 보고서](../results/midterm/report.md)에 지표와 그림을 정리했습니다. |
 | 추가 모델의 고정 조건 비교 | Random Oversampling과 FT-Transformer의 세 시드 학습을 마쳤습니다. | [공통 학습률 보고서](../results/reference/fixed-lr-comparison/report.md)에 Validation 지표와 비용을 기록했습니다. |
-| 학습률 탐색·최종 평가 | 후보 실행·기존 결과 재사용·선정·반복 도구를 준비했습니다. | 학습률 탐색과 최종 Test 평가는 아직 실행하지 않았습니다. |
+| 학습률 탐색·선정 결과 평가 | 신규 후보 12회와 반복 8회 학습 후 선정 체크포인트 18개를 재평가했습니다. | [선정 학습률 보고서](../results/reference/selected-lr-comparison/report.md)와 manifest에 지표·임계값·분석 대상을 저장했습니다. |
+| 최종 Test 평가 | 고정한 18개 체크포인트와 임계값 36개를 월 7에 적용했습니다. | [Test 보고서](../results/reference/final-test/report.md)에 실제 FPR과 탐지율, 월별 비교 및 검증 근거를 기록했습니다. |
+| 최종 오류·XAI | 전체 Test의 판정 유형별 특성 분포와 고정 모델의 658건 기여도를 분석했습니다. | [분석 보고서](../results/reference/final-analysis/report.md)에 네 대표 사례와 표본·기준점 민감도 및 수치 오차를 저장했습니다. |
+| 최종 문서 | 연구 보고서와 15분 발표 구성·원고를 작성했습니다. | [발표 원고](final-presentation.md)의 시간표는 리허설 목표이며 실제 발표 시간 확인은 남아 있습니다. |
 
 ## 데이터와 학습 조건
 
@@ -28,7 +31,9 @@
 
 학교 GPU의 비교 실험은 RTX A5000, PyTorch 2.10.0+cu130에서 실행했습니다. 시드 42·43·44, 배치 크기 256, AdamW, 학습률 0.001, 최대 20에포크, 조기 종료 patience 5를 사용했습니다. 각 실행의 최고 Validation AP 체크포인트를 저장했습니다.
 
-## 실험 결과
+## 공통 학습률의 실험 결과
+
+아래는 기존 학습률 0.001 조건의 비교입니다. 학습률 선정 후 결과와 변화는 [선정 학습률 보고서](../results/reference/selected-lr-comparison/report.md)에 별도로 기록했습니다.
 
 | 모델 | Validation AP 평균 | 표본 표준편차 | 평균 학습·검증 시간 |
 |---|---:|---:|---:|
@@ -43,9 +48,9 @@
 
 E1은 Train의 정상·사기 건수 비율인 96.532695를 양성 클래스 가중치로 사용했습니다. E2는 시드 42에서 감마 0.25와 0.5~4.0을 탐색했습니다. 감마 0.5가 가장 높았고, 추가 시드 43·44에서도 초기 감마 2.0보다 높은 AP를 기록했습니다. E2의 시드 42 결과에는 감마 선택의 영향이 포함됩니다.
 
-E1은 B0보다 평균 AP가 0.002844 높았습니다. E1과 E3의 파라미터 수는 각각 15,745개와 15,826개이며, E3는 세 시드 모두 E1보다 AP가 낮았습니다. 이번 비교에서는 E1을 중간발표 XAI 대상으로 선정했습니다. 최종 모델은 E4·E5의 Validation 비교까지 마친 뒤 정합니다.
+E1은 B0보다 평균 AP가 0.002844 높았습니다. E1과 E3의 파라미터 수는 각각 15,745개와 15,826개이며, E3는 세 시드 모두 E1보다 AP가 낮았습니다. 당시 비교에서는 E1을 중간발표 XAI 대상으로 선정했습니다. 이후 여섯 모델의 비교와 학습률 탐색을 거쳐 최종 XAI의 주 분석 모델은 E5로 정했습니다.
 
-기존 중간발표 실행과 추가 두 모델의 전체 학습 여섯 실행에 대한 로그 및 best.pt·last.pt를 로컬 checkpoints 폴더에 백업했습니다. 학습률 탐색 도구 보완 후 전체 테스트 113개가 통과했습니다. 원본 데이터·전처리 배열·가중치는 Git 추적에서 제외하고, 설정·집계 지표·보고서를 저장소에서 관리합니다.
+기존 중간발표 실행과 추가 두 모델의 전체 학습, 신규 학습률 탐색 20회의 로그 및 best.pt·last.pt를 로컬 checkpoints 폴더에 백업했습니다. 이번 평가의 검증 근거는 [실행 검증 기록](../results/reference/selected-lr-comparison/verification.json)과 [보고서](../results/reference/selected-lr-comparison/report.md)에 있습니다. 원본 데이터·전처리 배열·가중치는 Git 추적에서 제외하고, 설정·집계 지표·보고서를 저장소에서 관리합니다.
 
 ## 평가 기준
 
@@ -76,12 +81,12 @@ E1 시드 42의 사기 logit을 Train 평균 입력 baseline에서 Integrated Gr
 |---|---|---|
 | 중간발표 전 | Validation FPR·XAI 분석과 발표 자료를 검토합니다. | 실제 수치와 원본 로그가 일치하고 각 그림의 한계를 설명합니다. |
 | 공통 학습률 비교 | 기존 결과에 추가 두 모델의 전체 학습과 Validation 평가를 합쳤습니다. | 비율 0.1과 현재 FT-Transformer 구조의 세 시드 결과를 별도 경로에 기록했습니다. |
-| 제한적 학습률 탐색 | 시드 42에서 모델별 세 후보를 비교합니다. | 0.001 결과를 재사용하고 나머지 후보 12회만 새로 학습하며, Validation AP로 선정합니다. |
-| 선정 학습률 반복 | 선정 학습률을 고정하고 세 시드를 보고합니다. | 기존 실행을 재사용하며 필요한 시드 43·44 학습만 추가합니다. |
-| 전체 선택 고정 | B0~E5의 모델·손실·감마·샘플링·체크포인트·임계값을 고정합니다. | Validation AP로 최종 모델을 정하고 FPR 1%·5%의 임계값을 저장합니다. |
-| 최종 Test 평가 | 고정한 모델과 임계값을 월 7에 적용합니다. | AP·ROC-AUC와 실제 FPR·Precision·Recall·F1·혼동행렬을 모델별 세 시드 평균·표본 표준편차로 보고합니다. |
-| 오류·XAI 심층 분석 | 최종 모델의 FN·TP 및 FP·TN 특성 분포와 기여도를 비교합니다. | 낮은 FPR에서 놓친 사례, Validation·Test 차이, 표본 선택과 관측 패턴을 설명합니다. |
-| 기말 보고서 | B0~E5, FN, XAI, 학습 비용을 종합합니다. | 실행 방법과 한계, 실패한 개선 실험까지 결과에 포함합니다. |
+| 제한적 학습률 탐색 | 시드 42에서 모델별 세 후보를 비교했습니다. | 0.001 결과를 재사용하고 후보 12회를 새로 학습해 Validation AP로 선정했습니다. |
+| 선정 학습률 반복 | 선정 학습률을 고정하고 세 시드를 보고했습니다. | E1·E3·E4·E5의 시드 43·44 학습 8회를 추가했습니다. |
+| 전체 선택 고정 | B0~E5의 모델·손실·감마·샘플링·체크포인트·임계값을 기록했습니다. | [manifest](../results/reference/selected-lr-comparison/manifest.json)에 36개 운영점과 E5 분석 대상을 저장하고 Test 전에 검증했습니다. |
+| 최종 Test 평가 | 고정한 모델과 임계값을 월 7에 적용했습니다. | [평가 집계](../results/reference/final-test/test_summary.csv)에 AP·ROC-AUC·실제 FPR·Precision·Recall·F1·혼동행렬의 세 시드 평균과 표본 표준편차를 저장했습니다. |
+| 오류·XAI 심층 분석 | 최종 모델의 사기 누락·탐지 및 정상 오탐·판정의 특성 분포와 기여도를 비교했습니다. | [분석 기록](../results/reference/final-analysis/summary.json)에 수치 오차와 네 판정 유형 및 기준점 민감도를 저장했습니다. |
+| 기말 보고서 | 여섯 모델·사기 누락·XAI·학습 비용을 종합했습니다. | [최종 보고서](final-report.md)에 재현 방법과 한계, 실패한 개선 실험을 포함했습니다. |
 
 최종 발표일은 정해진 날짜를 전달받으면 일정에 반영합니다. Test 결과를 본 뒤 모델·손실함수·감마·샘플링 비율·임계값을 다시 선정하지 않습니다.
 
@@ -109,12 +114,12 @@ CPU에서 Train 2,000건·사기 21건과 Validation 1,000건·사기 13건을 �
 
 기본 MLP부터 Random Oversampling까지는 0.0003·0.001·0.003, FT-Transformer는 0.0001·0.0003·0.001을 비교합니다. 기존 감마 0.5, 오버샘플링 비율 0.1과 현재 모델 구조를 유지합니다. 시드 42에서 반올림 전 Validation AP로 선정하며 정확한 동률이면 0.001, 그 값이 없으면 낮은 학습률을 우선합니다. 실행 명령은 [README](../README.md)의 학습률 탐색 절에 있습니다.
 
-학습률 선정 뒤 시드 43·44를 추가하고 시드 42를 포함한 평균과 표본 표준편차를 보고합니다. 선정에 쓴 시드가 반복 보고에도 포함되는 한계를 밝힙니다. 학습률 후보 수만 같게 제한했으므로 기존 감마 탐색을 포함한 전체 튜닝 비용까지 같다고 주장하지 않습니다. 20에포크 상한 도달과 조기 종료를 구분하고, 모든 학습·체크포인트·Validation 임계값을 확정한 뒤 Test를 평가합니다.
+학습률 선정 뒤 필요한 시드 43·44를 추가하고 시드 42를 포함한 평균과 표본 표준편차를 보고했습니다. 선정 학습률과 후보별 결과는 [선정 원본](../results/reference/selected-lr-comparison/learning_rate_selection.json)에 보관합니다. 시드 42 선정에 사용한 정보가 반복 보고에도 포함되는 한계를 밝힙니다. 학습률 후보 수만 같게 제한했으므로 기존 감마 탐색을 포함한 전체 튜닝 비용까지 같다고 주장하지 않습니다. 20에포크 상한 도달과 조기 종료를 구분하고, 모든 학습·체크포인트·Validation 임계값을 확정한 뒤 Test를 평가합니다.
 
 ## XAI 확장과 후속 연구
 
-중간발표의 IG를 최종 모델에 확장하고 정상·사기 표본의 기여도 차이와 TP·TN·FP·FN을 분석합니다. 가능하면 소규모 baseline 민감도 분석을 추가합니다. 관측된 기여도와 분포 차이는 모델 예측에 대한 설명으로 제시합니다.
+중간발표의 Integrated Gradients를 최종 모델에 확장했습니다. Test 비율을 대략 유지한 256건과 네 판정 유형별 100건, 대표 사례를 구분해 658건을 설명했습니다. 실제 Train 행 기준점과의 민감도는 32건에서 확인했습니다. 관측된 기여도와 분포 차이는 모델 예측에 대한 설명으로 제시하며 인과적 원인으로 해석하지 않습니다.
 
 SHAP과 Precision@K·Recall@K는 B0~E5 및 핵심 XAI를 마친 뒤 여유가 있을 때 검토합니다. CTGAN 기반 사기 데이터 증강은 E6 후속 연구 후보로 유지하며, 생성 데이터 품질·중복·분포와 BAF 자체의 합성 데이터 특성을 검증하는 별도 작업이 필요합니다.
 
-최종 보고서에는 시간 분할, 추가 튜닝 예산 차이, 단일 월 Test와 세 시드 실험의 범위, 작은 표본·baseline에 의존한 XAI의 한계를 기록합니다.
+최종 보고서에는 시간 분할, 추가 튜닝 예산 차이, 단일 월 Test와 세 시드 실험의 범위, 작은 표본·기준점에 의존한 XAI의 한계를 기록했습니다. 실제 15분 제한은 발표자가 리허설로 확인해야 하며, 이번 작업에서는 요청에 따라 발표 구성과 원고까지만 작성했습니다.

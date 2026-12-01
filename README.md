@@ -256,6 +256,46 @@ PYTHONPATH=src python -m baf.lr_search repeat
 
 표의 `stop_reason`과 `best_at_epoch_limit`으로 조기 종료와 20에포크 상한을 구분합니다. 이 탐색은 정한 학습 예산 안에서의 학습률 비교이며 전역 최적화가 아닙니다. 기존 감마 탐색 등 전체 튜닝 이력과 시간도 함께 보고합니다. 개별 학습 CLI의 `--learning-rate`와 `--dry-run`으로도 설정을 확인할 수 있습니다.
 
+## 선정 학습률 Validation 평가
+
+학습률 탐색과 선정 학습률의 세 시드 학습을 마친 뒤 실행합니다. 전처리 배열, 기존·탐색 체크포인트, `results/learning-rate-search/selection.json`이 필요합니다. 설정은 `configs/selected-lr-validation.toml`에서 관리하며 Test를 열거나 모델을 학습하지 않습니다.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONPATH=src python -m baf.selected_validation
+MPLCONFIGDIR=/tmp/baf-mpl PYTHONPATH=src python -m baf.fixed_lr_plots \
+  --directory results/reference/selected-lr-comparison --title 'Selected learning rates'
+```
+
+시드별 지표·집계·PR 곡선·고정 학습률과의 비교는 [선정 학습률 보고서](results/reference/selected-lr-comparison/report.md)에 저장합니다. `manifest.json`은 선정 학습률의 체크포인트 해시, Validation FPR 1%·5% 임계값, XAI 대상과 결과 파일 해시를 기록합니다. 입력과 결과가 일치하면 재추론 없이 재사용하며, 변경되거나 중단된 결과는 덮어쓰지 않고 오류를 냅니다.
+
+행별 예측 NPZ와 데이터·가중치는 Git 추적에서 제외합니다. Git으로 받은 집계 결과만 있는 경우 `--output-dir results/verification/selected-lr-reproduced`를 추가해 새 경로에서 재평가하고 그래프의 `--directory`도 같은 경로로 지정합니다. Test 평가는 이 고정 기록을 확인한 뒤 별도로 진행합니다.
+
+## 최종 Test 평가
+
+완료된 선정 학습률 Validation 결과와 로컬 체크포인트가 필요합니다. `configs/final-test.toml`에서 Validation 설정·출력 경로·장치·배치 크기를 지정합니다. Test를 읽기 전에 기존 선택을 검증하고 `freeze.json`에 기록합니다. 저장한 18개 체크포인트와 Validation 임계값 36개를 그대로 사용하며, 실제 Test FPR이 상한을 넘어도 임계값을 바꾸지 않습니다.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONPATH=src python -m baf.final_test
+MPLCONFIGDIR=/tmp/baf-mpl PYTHONPATH=src python -m baf.test_plots
+```
+
+[최종 Test 보고서](results/reference/final-test/report.md)에 AP·ROC-AUC, 실제 FPR·Precision·Recall·F1·혼동행렬, 세 시드 편차와 Validation·Test 비교를 저장합니다. 완료 결과는 해시가 일치하면 재사용하고 변경되거나 중단된 결과는 덮어쓰지 않습니다. Test 결과로 모델·학습률·임계값을 다시 선정하지 않습니다.
+
+Git에서 제외한 데이터·가중치·행별 예측 NPZ는 별도로 준비합니다. 집계 파일만 받은 환경에서의 재현은 보고서의 새 출력 경로 절차를 따릅니다. 최종 XAI 대상은 Test 전에 Validation에서 정한 모델과 시드를 유지합니다.
+
+## 최종 오류 분석과 Integrated Gradients
+
+완료된 Test 결과와 같은 원본 Base.csv·전처리 배열·체크포인트를 사용합니다. `configs/final-analysis.toml`에서 표본 수와 수치 적분 설정을 관리합니다. Test 전에 정한 모델·시드·임계값·사기 logit·Train 평균 기준점을 유지하며 새 모델을 학습하지 않습니다.
+
+```bash
+OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONPATH=src python -m baf.final_analysis
+MPLCONFIGDIR=/tmp/baf-mpl PYTHONPATH=src python -m baf.analysis_plots
+```
+
+[오류·XAI 보고서](results/reference/final-analysis/report.md)는 전체 신청 표본과 네 판정 유형별 표본, 대표 사례, 표본·기준점 민감도를 구분합니다. 원본 행 위치와 월·정답을 검증하고 특수 결측을 제외한 원본 특성 분포를 요약합니다. 행별 기여도 NPZ는 Git에서 제외하며 집계·보고서·그림을 보관합니다. 기여도를 사기의 인과적 원인으로 해석하지 않습니다.
+
+전체 결과와 한계는 [최종 연구 보고서](docs/final-report.md), 15분 발표 구성과 원고는 [기말 발표 원고](docs/final-presentation.md)를 참조합니다. 실제 발표 자료 파일과 음독 리허설은 이 원고와 그림을 바탕으로 준비합니다.
+
 ## 연구 순서
 
 현재까지의 진행 상황과 후속 평가·XAI 계획은 [프로젝트 진행 기록](docs/project-status.md)에 정리했습니다.
